@@ -73,6 +73,7 @@ per:spouse(e1,e2)
 17743	"Digitel Mobile Philippines Inc., care își desfășoară activitatea sub numele de <e1> Sun Cellular </e1>, este o subsidiară deținută integral de <e2> Digital Telecommunications Philippines </e2> și este una dintre companiile de telecomunicații mobile din Filipine."
 org:subsidiaries(e2,e1)
 
+
 17764	"+ 1999 Capitol <e1> Capitol </e1> Record Company Promo Sheet al lui Garth Brooks . . The Life Of <e2> Chris Gaines </e2>."
 no_relation
 
@@ -151,6 +152,7 @@ per:countries_of_residence(e1,e2)
 
 17876	"În anii 1970, actorii <e1> Jack Cassidy </e1> și <e2> Shirley Jones </e2>, care erau căsătoriți, au locuit o vreme în Irvington împreună cu fiul lor Shaun Cassidy ( dar nu și David Cassidy, care nu mai locuia atunci cu familia )."
 per:spouse(e2,e1)
+
 
 17895	"Ales ca al șaselea lider al <e1> Parti </e1> la 15 noiembrie 2005, Boisclair a obținut 53,8 % din voturile membrilor partidului, comparativ cu rivala sa cea mai apropiată, <e2> Pauline Marois </e2>, care a obținut 30,6 %."
 per:employee_of(e2,e1)
@@ -231,6 +233,7 @@ org:members(e2,e1)
 17995	"În prezent, Robinson predă la <e1> Las Positas College </e1> din <e2> Livermore </e2>, CA, și la Cal State East Bay din Hayward, CA."
 org:city_of_headquarters(e1,e2)
 
+
 18002	"Judecătorul ( pensionar ) <e1> Khan Sahib HABIBULLAH Khan Marwat </e1> a fost ales primul și apoi al doilea președinte al <e2> Senatului </e2> Pakistanului."
 per:employee_of(e1,e2)
 
@@ -310,6 +313,7 @@ no_relation
 18140	"<e1> Rotherham </e1> are trei instituții de învățământ superior de frunte, <e2> Thomas Rotherham </e2> College, Dearne Valley College și Rotherham College of Arts and Technology."
 org:founded_by(e2,e1)
 
+
 18144	"În timpul campaniei, Partidul Democrat din <e1> Kansas </e1> a difuzat reclame care criticau asocierea <e2> lui </e2> cu Engle."
 no_relation
 
@@ -384,6 +388,7 @@ org:members(e2,e1)
 
 18242	"În timp ce era student la California State University Fresno, Salinas și-a publicat prima carte, Crazy Gypsy, care s-a vândut bine și i-a adus reputația atât de poet chicano, cât și de unul dintre liderii „ școlii <e1> Fresno </e1> ” de poeți, care îi includea pe <e2> Gary Soto </e2>, Ernesto Trejo, Leonard Adame și alții."
 per:employee_of(e2,e1)
+
 
 18243	"Potrivit informațiilor obținute de serviciul de informații macedonean, atacul a fost efectuat de peste 600 de insurgenți NLA sprijiniți de voluntari din <e1> Kosovo Protection Corps </e1>, care în timpul nopții au trecut din orașul Krivenik din <e2> Kosovo </e2> frontiera macedoneană."
 org:country_of_headquarters(e1,e2)
@@ -460,6 +465,7 @@ per:employee_of(e2,e1)
 18385	"<e1> Bard College </e1> a fost fondat în <e2> 1860 </e2> ca St. Stephen's College și este un colegiu privat de arte liberale din Annandale-on-Hudson, New York."
 org:founded(e1,e2)
 
+
 18386	"Spartan Squad este condusă de Associated Students și este deschisă tuturor studenților de licență și master înscriși la <e1> San Jose </e1> <e2> State </e2>."
 org:city_of_headquarters(e2,e1)
 
@@ -534,6 +540,7 @@ no_relation
 
 18500	"<e1> DC Chaudhary </e1> și-a continuat studiile de drept la University of Minnesota Law School din <e2> Minneapolis </e2>, Minnesota."
 per:cities_of_residence(e1,e2)
+
 
 18502	"La 7 octombrie, Gambetta a părăsit Parisul cu un balon cu aer cald și a ajuns în orașul Tours, de unde el și adjunctul său, <e1> Charles de Freycinet </e1>, au condus războiul în toată <e2> Franța </e2> neocupată."
 per:countries_of_residence(e1,e2)
@@ -622,6 +629,7 @@ per:countries_of_residence(e2,e1)
 18689	"Abbott a declarat marți că Howard Strickland, director sportiv adjunct la UMass, dr. Joel Gore, directorul medicinei cardiovasculare de la <e2> centru </e2>, i-a spus lui John Calipari, antrenorul Minutemen, că Camby poate juca după ce <e1> Howard </e1>, în vârstă de 70 de ani, a fost externat duminică din Royal North Shore Hospital din <e2> Sydney </e2>, ceea ce în Australia este Ziua Tatălui."
 per:cities_of_residence(e1,e2)
 
+
 18692	"Echipa de fotbal <e1> Jacksonville </e1> State Gamecocks din 2012 a reprezentat <e2> Jacksonville State University </e2> în sezonul de fotbal NCAA Division I FCS din 2012."
 org:city_of_headquarters(e2,e1)
 
@@ -700,6 +708,7 @@ no_relation
 
 18794	"<e1> Bartholomew </e1> s-a născut la Londra și a emigrat în <e2> Statele Unite </e2> la vârsta de 10 ani, după ce a fost selectat să joace rolul principal în David Copperfield ( 1935 ) al MGM."
 per:countries_of_residence(e1,e2)
+
 
 18804	"Afacerea a fost finalizată la 2 decembrie 2004 ; <e1> Quebecor </e1> a oferit CHUM 46 de milioane de dolari canadieni și participația de 29,9 % a <e2> Sun Media </e2> în CP24 pentru CKXT."
 no_relation
@@ -788,6 +797,7 @@ per:employee_of(e1,e2)
 18879	"Brion a clarificat ulterior statutul albumului într-un interviu pentru MTV News din ianuarie 2005 : a spus că <e1> Epic </e1> își dorea material în stilul albumului de debut al lui <e2> Apple </e2>, Tidal ( 1996 ), dar că, pus în fața Machine, pur și simplu nu li se părea o vânzare evidentă și ușoară."
 no_relation
 
+
 18884	"Curtea Constituțională a restabilit unul dintre numeroasele puncte juridice care fuseseră eliminate de centru-dreapta, a declarat ministrul <e1> Infrastructurii și Transporturilor </e1>, <e2> Antonio Di Pietro </e2>, fost magistrat din Milano."
 per:employee_of(e2,e1)
 
@@ -870,6 +880,7 @@ no_relation
 
 19028	"Ea a fost cea mai mare dintre cei doi copii ai lui Albert Gore Sr., membru al Camerei Reprezentanților SUA care ulterior a servit ca senator al SUA din <e1> Tennessee </e1>, și ai <e2> Pauline LaFon Gore </e2>, una dintre primele femei absolvente ale Vanderbilt University Law School."
 per:stateorprovinces_of_residence(e2,e1)
+
 
 19030	"A predat la școala de medicină a Vanderbilt University, la ceea ce era atunci Bowman Gray School of Medicine de la Wake Forest University din Carolina de Nord și la ceea ce este astăzi <e1> University of Texas Southwestern Medical School </e1> din <e2> Dallas </e2>, Texas."
 org:city_of_headquarters(e1,e2)
@@ -966,6 +977,7 @@ org:subsidiaries(e1,e2)
 19165	"<e1> Mașina ei </e1> era parcată aproape de apartamentul ei din <e2> Paris </e2>, în arondismentul 16."
 per:cities_of_residence(e1,e2)
 
+
 19189	"Franks a spus că a fost onorat când Georgia Music Hall of Fame and Museum din Macon a prezentat o expoziție despre cariera sa în Skillet Licker, alături de alte personalități <e1> din Georgia </e1>, Alan Jackson, <e2> Travis Tritt </e2> și Trisha Yearwood, expusă între 1996-2007."
 per:stateorprovinces_of_residence(e2,e1)
 
@@ -1049,6 +1061,7 @@ per:country_of_birth(e1,e2)
 19391	"China și <e1> Vanuatu </e1> au promis marți să-și extindă cooperarea în timpul vizitei de stat în China a președintelui Vanuatu, <e2> Kalkot Mataskelekele </e2>."
 per:employee_of(e2,e1)
 
+
 19399	"Bargheer a vizitat <e1> Elveția </e1> în 1935 și l-a întâlnit acolo pe <e2> Paul Klee </e2>."
 per:countries_of_residence(e2,e1)
 
@@ -1127,6 +1140,7 @@ per:title(e1,e2)
 
 19547	"Shahid Khudiram Metro Station este o stație a <e1> Kolkata Metro </e1> din Garia, un cartier sudic al <e2> Kolkata </e2>, India."
 org:city_of_headquarters(e1,e2)
+
 
 19548	"Printre aceștia s-au numărat primarul orașului New York, Fiorello La Guardia, editorialistul Franklin Pierce Adams, actorul-regizor George M. Cohan, dramaturgul-regizor George S. Kaufman, editorul <e1> New York </e1> World Herbert Bayard Swope, editorialistul Walter Winchell și actrița <e2> Tallulah Bankhead </e2>."
 per:employee_of(e2,e1)
@@ -1218,6 +1232,7 @@ per:cities_of_residence(e1,e2)
 
 19685	"O replică pictată manual, în mărime naturală, a Tapiseriei de la Bayeux se află la <e1> University of West Georgia </e1> din <e2> Carrollton </e2>, Georgia, Statele Unite."
 org:city_of_headquarters(e1,e2)
+
 
 19691	"<e1> Fiica sa </e1>, Jackie Frazier-Lyde, este avocată și a lucrat în numele tatălui ei pentru a urmări sumele despre care susțineau că i se datorau într-o afacere imobiliară din <e2> Pennsylvania </e2>."
 per:stateorprovinces_of_residence(e1,e2)
@@ -1326,6 +1341,7 @@ org:members(e2,e1)
 19864	"Gable a găsit de lucru la mai multe companii teatrale de mâna a doua și astfel și-a făcut drum prin Midwest până la Portland, <e1> Oregon </e1>, unde a lucrat apoi ca vânzător de cravate în magazinul universal <e2> Meier Frank </e2>."
 org:stateorprovince_of_headquarters(e2,e1)
 
+
 19867	"Un lider al sindicalului francez <e1> du travail </e1> ( <e2> CGT </e2> ) în Africa de Vest, Bassirou începuse să promoveze ideea că sindicaliștii africani ar trebui să devină independenți de centrele franceze."
 org:alternate_names(e1,e2)
 
@@ -1433,6 +1449,7 @@ org:subsidiaries(e2,e1)
 20067	"<e1> Sharada </e1> Srinivasan, profesor la National Institute of Advanced Studies, Bangalore, <e2> India </e2>, lucrează în domeniul studiilor științifice interdisciplinare în artă, arheologie, arheometalurgie și cultură și este, de asemenea, o apreciată interpretă de dans clasic Bharata Natyam."
 per:countries_of_residence(e1,e2)
 
+
 20072	"Cu primele două proiecte am făcut totul în <e1> Arizona </e1>, ceea ce mi-a făcut foarte convenabil pentru <e2> mine </e2> să cobor pur și simplu cu mașina până la studio."
 per:stateorprovinces_of_residence(e2,e1)
 
@@ -1531,6 +1548,7 @@ org:stateorprovince_of_headquarters(e1,e2)
 
 20224	"( Toamna trecută, Alexandra Robbins a consemnat un fenomen similar în The Overachievers, o carte bazată pe anul petrecut urmărind elevii de la alma mater-ul ei, <e1> Walt Whitman High School </e1> din <e2> Bethesda </e2>, Md. )."
 org:city_of_headquarters(e1,e2)
+
 
 20225	"Grupurile de mediu au numit măsura, co-sponsorizată de colegul democrat al lui Kerry, senatorul <e1> Ron Wyden </e1> din <e2> Oregon </e2>, un moment de cotitură în lupta împotriva exploatării forestiere ilegale."
 per:employee_of(e1,e2)
@@ -1674,6 +1692,7 @@ org:alternate_names(e2,e1)
 
 20439	"La 14 noiembrie 2007, <e1> Lothian and Borders Police </e1> a confirmat că rămășițele umane găsite în grădina din spatele casei de pe 50 Irvine Drive, o locuință din <e2> Margate </e2> ocupată de Tobin în 1991, erau ale lui Vicky Hamilton."
 org:city_of_headquarters(e1,e2)
+
 
 20444	"Suntem adunați la <e1> Bangkok </e1>, Thailanda, pentru conferința International Development Studies Conference on Mainstreaming Human Security : The Asian Contribution, desfășurată pe 4-5 octombrie 2007 la <e2> Chulalongkorn University </e2>."
 org:city_of_headquarters(e2,e1)
@@ -1845,6 +1864,7 @@ per:origin(e2,e1)
 
 20747	"A urmat Instituto Superior de..., Instituto Nacional Superior, Saint Joseph's University din Philadelphia și <e1> Chapman University </e1> din <e2> Orange </e2> County, California."
 org:city_of_headquarters(e1,e2)
+
 
 20749	"Mai devreme, se întâlnise deja cu noul prim-ministru polonez Kazimierz Marcinkiewicz și cu președintele <e1> Lituaniei </e1>, <e2> Valdas Adamkus </e2>."
 per:origin(e2,e1)
