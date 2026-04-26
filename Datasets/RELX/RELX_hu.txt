@@ -396,6 +396,8 @@ org:country_of_headquarters(e1,e2)
 
 18245	"A Psycho Active a <e1> sacramentói </e1> rapper, <e2> X-Raided </e2> debütáló albuma."
 per:cities_of_residence(e2,e1)
+
+
 18254	"A texasi <e1> Houston </e1> városában található Methodist DeBakey Heart Centerben dolgozott, és kardiotorakális sebészeti professzor volt a <e2> Baylor College of Medicine </e2> intézményben."
 no_relation
 
@@ -894,6 +896,8 @@ org:city_of_headquarters(e1,e2)
 
 19056	"Az <e1> Iron Horse Middle School </e1> a 12601 Alcosta Blvd. címen található; <e2> San Ramon </e2>, CA 34583."
 org:city_of_headquarters(e1,e2)
+
+
 19057	"Mazzantini <e1> Elisa </e1> Facchinivel házas, aki állatorvos, és szélsőként játszik az <e2> Olaszország </e2> női rögbiválogatottjában, valamint a Red Panthers Benetton Treviso női csapatában."
 per:countries_of_residence(e1,e2)
 
@@ -1332,6 +1336,8 @@ org:stateorprovince_of_headquarters(e1,e2)
 
 19861	"A <e1> Utah Army National Guard </e1> az <e2> Egyesült Államok </e2> Hadseregének és az Egyesült Államok Nemzeti Gárdájának egyik alkotóeleme."
 org:members(e2,e1)
+
+
 19864	"Gable több másodosztályú színtársulatnál talált munkát, így jutott el végül a középnyugaton át az oregoni Portlandbe, ahol ezután nyakkendőárusként dolgozott a <e2> Meier Frank </e2> áruházban, <e1> Oregon </e1> államban."
 org:stateorprovince_of_headquarters(e2,e1)
 
@@ -1842,6 +1848,8 @@ per:employee_of(e1,e2)
 
 20694	"Az eredmények az egész világot lenyűgözték volna: a kis <e1> Mauritius </e1> Sir <e2> Anerood Jugnauth </e2> miniszterelnöksége alatt gazdasági csodát vitt véghez."
 per:countries_of_residence(e2,e1)
+
+
 20721	"A Springbokstól elszenvedett két súlyos vereség után az All Blacks ellen Új-Zélandon - mindkettőt az ír Alan Lewis és Alain Rolland vezette - de Villiers megkérdőjelezte ítéleteiket a <e1> Fox Sports </e1> 'Rugby Club' műsorában <e2> Ausztráliában </e2>, július 21-én."
 org:country_of_headquarters(e1,e2)
 
