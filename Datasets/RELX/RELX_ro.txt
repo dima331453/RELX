@@ -38,7 +38,7 @@ org:alternate_names(e1,e2)
 org:subsidiaries(e1,e2)
 
 
-17710	"După ce ziarele locale au relatat că fonduri din fundația Arizona State mergeau pentru a sprijini studenți fără acte și că fonduri publice ar fi putut fi implicate în administrarea ajutorului, dl. <e2> Martin </e2> spune că biroul său a fost inundat de sute de apeluri, inclusiv aproximativ o duzină de la donatori ai universității care erau foarte supărați."
+17710	"După ce ziarele locale au relatat că fonduri din fundația <e1> Arizona </e1> State mergeau pentru a sprijini studenți fără acte și că fonduri publice ar fi putut fi implicate în administrarea ajutorului, dl. <e2> Martin </e2> spune că biroul său a fost inundat de sute de apeluri, inclusiv aproximativ o duzină de la donatori ai universității care erau foarte supărați."
 no_relation
 
 
