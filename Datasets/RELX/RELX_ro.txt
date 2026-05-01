@@ -1,0 +1,2007 @@
+17647	"<e1> Sacramento Heatwave </e1> este o echipă din American Basketball Association ( ABA ) cu sediul în Sacramento, <e2> California </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+17650	"<e1> Viva </e1> este numele de marcă pentru planul de transport rapid al <e2> Regiunii York </e2> și a fost finanțat printr-un consorțiu de parteneriat public-privat ( P3 ) numit York Region Rapid Transit Corporation."
+org:alternate_names(e1,e2)
+
+
+17655	"<e1> Sydenham Institute of Management Studies </e1> Research and Entrepreneurship Education ( <e2> SIMSREE </e2> ) este unul dintre institutele de management de elită ale țării, oferind studii de management în cadrul Universității din Mumbai, fiind numit după guvernatorul de atunci al Bombayului, Lord Sydenham of Combe, în 1913."
+org:alternate_names(e2,e1)
+
+
+17674	"Echipa de fotbal <e1> Indiana Hoosiers </e1> din 2001 a reprezentat <e2> Universitatea Indiana </e2> Bloomington în sezonul de fotbal NCAA Division I-A din 2001."
+org:alternate_names(e1,e2)
+
+
+17680	"Unii angajați ai Universității Osaka sunt reprezentați de General Union, membru al <e1> National Union of General Workers </e1> ( NUGW ), care este la rândul său membru al National Trade Union Council ( <e2> Zenrokyo </e2> )."
+org:members(e2,e1)
+
+
+17697	"Când <e1> școlile </e1> au fost consolidate în <e2> 1974 </e2>, sportivii elevi din Haubstadt au trebuit să participe la Pocket Athletic Conference."
+no_relation
+
+
+17699	"Până în <e1> 1995 </e1>, fuziunea dintre TSB Group Plc. și Lloyds Bank a făcut ca Hill Samuel să devină o subsidiară a <e2> Lloyds TSB </e2>."
+no_relation
+
+
+17705	"În Eckington exista și Eckington Secondary Modern School pe School Street ; când liceul a devenit prima școală comprehensivă din <e1> Derbyshire </e1> - Westfield School - în 1957, aceasta a devenit <e2> Eckington Junior School </e2>."
+org:stateorprovince_of_headquarters(e2,e1)
+
+
+17706	"Trei programe de știri pe zi sunt difuzate pe plan intern pe <e1> TVE1 </e1> și pe plan internațional pe <e2> TVE </e2> Internacional."
+org:alternate_names(e1,e2)
+
+
+17709	"<e1> NBC Universal </e1> și Microsoft, companiile-mamă ale <e2> msnbc.com </e2>, poartă discuții la nivel înalt despre schimbarea numelui acestuia, un demers neobișnuit și potențial riscant pentru al treilea cel mai popular site de știri din Statele Unite."
+org:subsidiaries(e1,e2)
+
+
+17710	"După ce ziarele locale au relatat că fonduri din fundația <e1> Arizona </e1> State mergeau pentru a sprijini studenți fără acte și că fonduri publice ar fi putut fi implicate în administrarea ajutorului, dl. <e2> Martin </e2> spune că biroul său a fost inundat de sute de apeluri, inclusiv aproximativ o duzină de la donatori ai universității care erau foarte supărați."
+no_relation
+
+
+17711	"<e1> Spartans </e1> își jucau meciurile de acasă pe Spartan Stadium din East Lansing, <e2> Michigan </e2>."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+17713	"În diferite momente ale carierei sale, a ocupat funcții editoriale de rang înalt la The Statesman, The Daily Telegraph, The <e1> Times </e1> of <e2> India </e2>, The Indian Express și, cel mai recent, la India Today, unde a fost Managing Editor până în 2003."
+org:subsidiaries(e2,e1)
+
+
+17715	"La 18 decembrie 2001, DEVCO a vândut toate activele de suprafață, inclusiv cheiurile maritime internaționale, calea ferată, drepturile de trecere ale căii ferate, locomotivele și materialul rulant, precum și o facilitate de depozitare a cărbunelui și ateliere de locomotive de la Victoria Junction, către 510845 New Brunswick Incorporated, o subsidiară deținută integral de <e1> Emera </e1>, holdingul care deține <e2> Nova Scotia </e2> Power și operatorul Lingan Generating Station."
+org:subsidiaries(e1,e2)
+
+
+17727	"În acea perioadă, în <e1> Boston </e1>, a cântat cu propriile sale grupuri, precum și cu Tiger's Baku, înlocuindu-l pe <e2> Mike Stern </e2> în acel grup, înainte de a se muta la New York în jurul anului 1980."
+per:cities_of_residence(e2,e1)
+
+
+17729	"<e1> Plumer </e1> a devenit ulterior democrat-republican și a servit ca guvernator al <e2> New Hampshire </e2> în 1812, 1813 și 1816-1819."
+per:employee_of(e1,e2)
+
+
+17735	"Odată stabilite filmările în <e1> Tennessee </e1>, <e2> Cyrus </e2> a fost copleșită de emoția foarte pozitivă a întoarcerii acasă și a scris Back to Tennessee cu ajutorul compozitorilor Tamara Dunn și Matthew Wilder."
+no_relation
+
+
+17739	"<e1> Berlusconi </e1> s-a aflat în centrul unei furtuni mediatice care îl presează să-și explice relația cu Noemi Letizia, un scandal care a declanșat o dispută publică între el și a doua sa soție, <e2> Veronica Lario </e2>, care a depus cerere de divorț."
+per:spouse(e1,e2)
+
+
+17743	"Digitel Mobile Philippines Inc., care își desfășoară activitatea sub numele de <e1> Sun Cellular </e1>, este o subsidiară deținută integral de <e2> Digital Telecommunications Philippines </e2> și este una dintre companiile de telecomunicații mobile din Filipine."
+org:subsidiaries(e2,e1)
+
+
+17764	"+ 1999 Capitol <e1> Capitol </e1> Record Company Promo Sheet al lui Garth Brooks . . The Life Of <e2> Chris Gaines </e2>."
+no_relation
+
+
+17769	"Convingerea <e1> Polydor </e1> în viitoarea celebritate a lui <e2> Sheridan </e2> era atât de puternică, încât au ținut ascunse cele două piese solo ale Beatle-ilor până mult mai târziu."
+no_relation
+
+
+17774	"<e1> Pathway Communications </e1> este un furnizor canadian de servicii Internet ( ISP ) situat în Markham, <e2> Ontario </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+17775	"<e1> UHD </e1> are un număr de studenți înscriși care o face a 13-a cea mai mare universitate publică din Texas și a doua cea mai mare universitate din zona <e2> Houston </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+17777	"În <e1> 1957 </e1>, ei au cumpărat o participație la Roulette Records, unde amândoi au scris cântece pentru diverși artiști, precum Valerie Carr, și au produs mari hituri pentru <e2> Jimmie Rodgers </e2>, inclusiv Honeycomb ( Billboard # 1 ), Kisses Sweeter Than Wine ( Billboard # 3 ), Oh-Oh I'm Falling in Love Again și Secretly."
+no_relation
+
+
+17778	"În același an, guvernul italian a comandat două submarine U212A construite de Fincantieri pentru <e1> Marina Militare </e1> ( <e2> Marina Italiană </e2> ) la șantierul naval Muggiano, desemnate drept clasa Todaro."
+org:alternate_names(e1,e2)
+
+
+17784	"În prezent, surorile sponsorizează <e1> Nazareth Academy </e1>, un liceu catolic mixt din <e2> La Grange Park </e2>, Illinois."
+org:city_of_headquarters(e1,e2)
+
+
+17785	"Sehgal a primit premiul <e1> </e1> la Art <e2> Basel </e2>, Elveția, în 2004."
+no_relation
+
+
+17791	"Numit Piers Stefan Pughe-Morgan de către tatăl său vitreg, Morgan a urmat școala independentă Cumnor House de la vârsta de șapte până la treisprezece ani, apoi <e1> Chailey School </e1>, o școală secundară comprehensivă din Chailey, lângă Lewes, <e2> East Sussex </e2>, urmată de Lewes Priory School pentru sixth form."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+17794	"In Terrorem a fost, de asemenea, invocat de Înalta Curte a <e1> Australiei </e1> în cauza Andrews v <e2> Australia and New Zealand Banking Group </e2> Ltd. din 2012."
+no_relation
+
+
+17805	"Un bărbat înarmat l-a împușcat mortal miercuri pe <e1> Bill Gwatney </e1>, președintele <e2> Arkansas Democratic Party </e2>, la sediul partidului din Little Rock."
+per:employee_of(e1,e2)
+
+
+17807	"Până în acel moment, majoritatea campusurilor au început să fie identificate prin numele orașului plus cuvântul state ( de ex. <e1> San Jose </e1> <e2> State </e2>, San Diego State, San Francisco State )."
+no_relation
+
+
+17812	"Au semnat Tratatul de la Troyes, prin care Henric s-a căsătorit în cele din urmă cu fiica lui Charles, <e1> Catherine of Valois </e1>, iar moștenitorii lui Henric urmau să moștenească tronul <e2> Franței </e2>."
+per:countries_of_residence(e1,e2)
+
+
+17813	"<e1> Yemenia </e1> <e2> Yemen </e2> Airways Boeing 727-2N8 a decolat de pe Aeroportul Internațional Sana'a, având ca destinație o escală la Aeroportul Taiz-Al Janad din Ta'izz."
+org:alternate_names(e1,e2)
+
+
+17815	"El este profesor de științe politice la <e1> Universitatea din Minnesota </e1>, <e2> SUA </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+17839	"Agustin Carstens, șeful <e1> Băncii Mexicului </e1>, a declarat miercuri într-o conferință de presă că peso-ul <e2> Mexicului </e2> crește parțial deoarece ratele scăzute din Statele Unite îi încurajează pe investitori să-și plaseze banii în Mexic."
+org:country_of_headquarters(e1,e2)
+
+
+17847	"Petraeus este, de asemenea, autor al noii doctrine a armatei despre cum se luptă într-o contrainsurgență, elaborată în timpul mandatului său de anul trecut ca șef al Combined Arms Center și al <e1> Command and General Staff College </e1> de la <e2> Fort Leavenworth </e2>, Kansas."
+org:city_of_headquarters(e1,e2)
+
+
+17851	"Furnizorii de camere pentru semafor roșu din SUA includ : <e1> Affiliated Computer Services </e1> ( ACS ) State and Local Solutions, o companie Xerox din <e2> Dallas </e2>, Texas ; American Traffic Solutions din Scottsdale, Arizona, deținută în proporție de 1/3 de Goldman Sachs ; Brekford International Corp. din Hanover, Maryland ; CMA Consulting Services Inc. din Latham, New York ; Gatso USA din Beverly, Massachusetts ; iTraffic Safety LLC din Ridgeland, South Carolina ; Optotraffic din Lanham, Maryland ; Redflex Traffic Systems din Phoenix, Arizona, cu compania-mamă în Australia ; RedSpeed-Illinois LLC din Lombard, Illinois, a cărei companie-mamă este în Worcestershire, Anglia ; SafeSpeed LLC din Chicago, Illinois și SENSYS America Inc. din Miami, Florida."
+org:city_of_headquarters(e1,e2)
+
+
+17874	"Președintele <e1> Abdelaziz Bouteflika </e1> a sugerat că teroriștii în cauză au găsit adăpost în <e2> Maroc </e2>, dar ulterior și-a retras acuzația."
+per:countries_of_residence(e1,e2)
+
+
+17876	"În anii 1970, actorii <e1> Jack Cassidy </e1> și <e2> Shirley Jones </e2>, care erau căsătoriți, au locuit o vreme în Irvington împreună cu fiul lor Shaun Cassidy ( dar nu și David Cassidy, care nu mai locuia atunci cu familia )."
+per:spouse(e2,e1)
+
+
+17895	"Ales ca al șaselea lider al <e1> Parti </e1> la 15 noiembrie 2005, Boisclair a obținut 53,8 % din voturile membrilor partidului, comparativ cu rivala sa cea mai apropiată, <e2> Pauline Marois </e2>, care a obținut 30,6 %."
+per:employee_of(e2,e1)
+
+
+17906	"Mutharika, fost loialist al United Democratic Front ( UDF ) și ales în funcție pe listele <e1> UDF </e1> în 2004, a părăsit partidul pentru a forma DPP după ce a intrat în conflict cu predecesorul său, fostul președinte <e2> Bakili Muluzi </e2>."
+per:employee_of(e2,e1)
+
+
+17919	"<e1> Hybrid Ice </e1> este o formație rock din Danville, <e2> Pennsylvania </e2>, cunoscută în special pentru piesa Magdelene, lansată pe albumul Hybrid Ice în 1982, care a devenit la vremea respectivă un hit radio."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+17921	"La 11 noiembrie 2012, Dennison s-a retras din funcția de antrenor principal de fotbal la <e1> Walsh University </e1> din North Canton, <e2> Ohio </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+17923	"În timp ce era în armată, Onoja a urmat <e1> Cameron University </e1>, Oklahoma, și <e2> Oklahoma </e2> State University, obținând o diplomă în științe politice."
+org:members(e2,e1)
+
+
+17931	"Ultimele două și-au realizat încercările pentru coperta revistei <e1> Seventeen </e1>, unde amândouă au excelat și au impresionat-o pe <e2> Ann Shoket </e2>."
+org:top_members/employees(e1,e2)
+
+
+17950	"În ianuarie 1993, <e1> Brown </e1> a fost ales de președintele Bill Clinton pentru postul de secretar al <e2> Veterans Affairs </e2>, funcție în care a servit până în 1997."
+per:employee_of(e1,e2)
+
+
+17951	"A cântat pentru scurt timp la tobe și chitară bas în trupe precum <e1> The Used </e1>, Vendetta Red, <e2> Green </e2> Day, Good Charlotte și MxPx."
+no_relation
+
+
+17952	"Brand Nubian este un grup american de hip hop din New Rochelle, New York, alcătuit din trei MC : <e1> Grand Puba </e1> ( născut Maxwell Dixon la 4 martie 1966 ), Sadat X ( anterior Derek X, născut Derek Murphy la <e2> 29 decembrie 1968 </e2> ) și Lord Jamar ( născut Lorenzo Dechalus la 17 septembrie 1968 ) și doi DJ : DJ Alamo și DJ Sincere."
+no_relation
+
+
+17954	"Tipperary a câștigat <e1> liga </e1>, învingând <e2> New York </e2> cu 6-14 la 2-5 în finală, după ce învinsese Wexford în finala de „ acasă ”."
+no_relation
+
+
+17962	"Pentru a accelera creșterea peste hotare, Immelt l-a reatribuit luna trecută pe <e1> John G. Rice </e1>, vicepreședinte, la Hong Kong, unde <e2> el </e2> va supraveghea vânzările, marketingul și operațiunile din afara Statelor Unite."
+per:alternate_names(e2,e1)
+
+
+17967	"Britanicele Georgina Chapman și Keren Craig s-au întâlnit la <e1> Chelsea College of Art and Design </e1> din <e2> Londra </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+17974	"În anul următor a candidat împotriva lui <e1> Charles L. McNary </e1> pentru nominalizarea <e2> republicană </e2> la Senatul SUA, pierzând în alegerile primare din mai."
+per:employee_of(e1,e2)
+
+
+17976	"Din 1974 până în 1979 a servit ca procuror general pentru <e1> Anglia </e1>, Țara Galilor și Irlanda de Nord sub prim-miniștrii laburiști Harold Wilson și <e2> James Callaghan </e2>."
+per:countries_of_residence(e2,e1)
+
+
+17980	"A lucrat ca prezentatoare de știri la <e1> TG4 </e1>, TV3 și Sky News <e2> Ireland </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+17983	"Field Marshal Prince Bhanurangsi Savangwongse The Prince Banubandhu Vongsevoradej ( 11 ianuarie 1859 - 13 iunie 1928 ) ( ) a fost fiul regelui <e1> Mongkut </e1> al Siamului și al reginei <e2> Debsirindra </e2>."
+per:spouse(e1,e2)
+
+
+17984	"<e1> Hasland Junior School </e1> este o școală de dimensiune medie pentru 339 de elevi, situată în satul Hasland din Chesterfield, <e2> Derbyshire </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+17991	"În sectorul telecomunicațiilor, <e1> VimpelCom </e1> din Rusia a anunțat la mijlocul lunii iulie 2009 lansarea comercială în Vietnam a serviciului său mobil <e2> Beeline </e2> prin GTEL-Mobile, un joint venture cu o companie vietnameză de stat."
+org:subsidiaries(e1,e2)
+
+
+17993	"Echipa de fotbal <e1> Georgia Tech Yellow Jackets </e1> din 1996 a reprezentat <e2> Georgia Institute of Technology </e2> în sezonul de fotbal NCAA Division I-A din 1996."
+org:members(e2,e1)
+
+
+17995	"În prezent, Robinson predă la <e1> Las Positas College </e1> din <e2> Livermore </e2>, CA, și la Cal State East Bay din Hayward, CA."
+org:city_of_headquarters(e1,e2)
+
+
+18002	"Judecătorul ( pensionar ) <e1> Khan Sahib HABIBULLAH Khan Marwat </e1> a fost ales primul și apoi al doilea președinte al <e2> Senatului </e2> Pakistanului."
+per:employee_of(e1,e2)
+
+
+18005	"<e1> Ollivier </e1> a eliminat excepțiile din amnistia generală în 1870, iar Ledru-Rollin s-a întors în <e2> Franța </e2> după douăzeci de ani de exil."
+per:countries_of_residence(e1,e2)
+
+
+18010	"Ghosh face parte din Consiliul Canadian Council of Chief Executives, a fost fost președinte al National Telecom Committee al Confederation of Indian Industry, fost președinte al Cellular Operators Association of <e1> India </e1> și un absolvent distins al <e2> Indian Institute of Technology Delhi </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+18028	"<e1> Humaira Begum </e1> ( 1918 - 27 iunie 2002 ) a fost soția regelui <e2> Mohammed Zahir Shah </e2> și ultima regină-consort a Afganistanului."
+per:spouse(e2,e1)
+
+
+18031	"Acest canal a debutat la 1 mai 2002 și a fost cunoscut sub numele de <e1> Nicktoons </e1> TV de la lansare până în mai 2003, iar ca Nicktoons Network din <e2> 2005 </e2> până în septembrie 2009."
+org:founded(e1,e2)
+
+
+18040	"Informații biografice despre CEO-ul <e1> Pfizer </e1>, <e2> Ian Read </e2>."
+org:top_members/employees(e1,e2)
+
+
+18047	"Anterior, Patriciu a fost președinte și CEO al The <e1> Rompetrol </e1> Group NV ( TRG ), o companie multinațională petrolieră cu sediul în <e2> Țările de Jos </e2>, care operează în 13 țări și are majoritatea activelor și veniturilor sale în România, Franța și Europa de Sud-Est."
+org:country_of_headquarters(e1,e2)
+
+
+18049	"Etajul al cincilea este folosit pentru Colecția Capitală <e1> Cardiff </e1>, cu cărți despre istoria <e2> Cardiff </e2>, Colecția Țara Galilor cu cărți despre istoria Țării Galilor și publicații în limba galeză."
+org:alternate_names(e2,e1)
+
+
+18067	"Cea mai apropiată stație South Shore Line este situată în centrul orașului Gary și poate fi accesată folosind ruta <e1> GPTC </e1> <e2> 17 </e2>."
+org:subsidiaries(e1,e2)
+
+
+18068	"Prim-ministrul român Călin <e1> Popescu-Tăriceanu </e1> ar putea anunța duminică o remaniere guvernamentală, au declarat sâmbătă surse din partidul de guvernământ <e2> Partidul Național Liberal </e2> ( PNL )."
+org:top_members/employees(e2,e1)
+
+
+18069	"<e1> Nye </e1> este cel mai mare comitat din <e2> Nevada </e2> și al treilea cel mai mare comitat din Statele Unite continentale, după comitatul San Bernardino din California și comitatul Coconino din Arizona."
+no_relation
+
+
+18078	"Rezultatele primului program comprehensiv de screening pentru cancer colorectal din țară au fost lansate recent, la 27 iulie 2009, la Adelaide and Meath Hospital Dublin Incorporating the <e1> National Children </e1> Hospital <e2> Tallaght </e2> ( AMNCH )."
+org:city_of_headquarters(e1,e2)
+
+
+18094	"Secția de baschet <e1> Boca Juniors </e1> face parte din clubul multisportiv <e2> Club Boca Juniors </e2>, cu sediul în Buenos Aires, Argentina."
+org:subsidiaries(e2,e1)
+
+
+18098	"<e1> El </e1> a deținut această funcție până când a fost numit în Consiliul <e2> Guvernatorului </e2> în Adunarea Generală a Virginiei, în 1733."
+per:employee_of(e1,e2)
+
+
+18102	"<e1> Grae </e1> este copilul unui muzician de jazz ( pianistul sud-african Abdullah Ibrahim ) și face parte din scena hip-hop din <e2> New York </e2> încă din 1996."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+18107	"În decembrie 2004, Manning a primit Star of the Caribbean Award din partea Central American Action pentru sprijinul acordat țărilor caraibiene în perioade de dificultate și a primit titlul de Doctor of Laws Honoris Causa de la <e1> Medgar Evers College </e1> din <e2> Brooklyn </e2>, în New York City, în septembrie 2007, pentru cariera sa de 36 de ani în serviciul public."
+org:city_of_headquarters(e1,e2)
+
+
+18121	"Chalmers, născut în <e1> Edinburgh </e1>, a studiat la Londra sub îndrumarea lui <e2> Allan Ramsay </e2>, fiul lui Allan Ramsay poetul, iar ulterior sub maeștri în Italia."
+per:cities_of_residence(e2,e1)
+
+
+18129	"Cei peste douăzeci de nominalizați includ prima femeie medic, Elizabeth Blackwell ; și doi foști Surgeon Generals ai <e1> Statelor Unite </e1>, Antonia Novello și <e2> Joycelyn Elders </e2>."
+no_relation
+
+
+18135	"Pe <e1> 28 februarie </e1> 2012, <e2> Apple </e2> a anunțat un eveniment media programat pentru 7 martie 2012 la Yerba Buena Center."
+no_relation
+
+
+18140	"<e1> Rotherham </e1> are trei instituții de învățământ superior de frunte, <e2> Thomas Rotherham </e2> College, Dearne Valley College și Rotherham College of Arts and Technology."
+org:founded_by(e2,e1)
+
+
+18144	"În timpul campaniei, Partidul Democrat din <e1> Kansas </e1> a difuzat reclame care criticau asocierea <e2> lui </e2> cu Engle."
+no_relation
+
+
+18149	"Sheffield Hallam University ( <e1> SHU </e1> ) este o universitate din <e2> South Yorkshire </e2>, Anglia, cu două campusuri în Sheffield."
+org:city_of_headquarters(e1,e2)
+
+
+18151	"Deși pierderile raportate astăzi este probabil să continue pe măsură ce restructurarea avansează și întrucât mediul de credit rămâne dificil, sunt încrezător că bazele au fost bine puse pentru redresare și pentru o revenire la proprietate privată la momentul potrivit, a declarat președintele executiv al <e1> Northern Rock </e1>, <e2> Ron Sandler </e2>."
+org:top_members/employees(e1,e2)
+
+
+18159	"În interviuri acordate unei televiziuni <e1> pakistaneze </e1>, <e2> Haider </e2> a făcut ulterior declarații contradictorii despre retragerea din cricket și solicitarea de azil în Marea Britanie."
+per:origin(e2,e1)
+
+
+18160	"Producătorii de oțel din <e1> Japonia </e1>, precum <e2> Nippon Steel </e2> Corporation, se bazează pe țările străine pentru 50 % din veniturile lor, deoarece cererea internă rămâne slabă."
+org:country_of_headquarters(e2,e1)
+
+
+18161	"Potrivit istoricului Ramon Rosa ; a avut nefericirea de a se naște . . în acea tristă eră de izolare și întuneric total în care <e1> Honduras </e1> nu avea școli . . prin urmare <e2> Morazan </e2> a trebuit să învețe în școli private, cu o organizare îngrozitoare și susținute din contribuțiile părinților."
+per:countries_of_residence(e2,e1)
+
+
+18166	"<e1> Reno Air </e1> oferea servicii din huburile sale de la Aeroportul Internațional Reno/Tahoe din <e2> Reno </e2>, Nevada, și de la Aeroportul Internațional San Jose din San Jose, California, către destinații din vestul Statelor Unite, Canada ( Vancouver, British Columbia ) și, în mod limitat, către coasta de est a SUA."
+org:city_of_headquarters(e1,e2)
+
+
+18167	"<e1> John Singleton Copley </e1> a fost elevul său și se spune că, în cele din urmă, și-a părăsit atelierul din <e2> Boston </e2> din gelozie față de succesul superior al lui Copley."
+per:cities_of_residence(e1,e2)
+
+
+18177	"NBF și <e1> Tokio </e1> Marine and Nichido Fire din <e2> Japonia </e2> vor continua să dețină locuri în consiliul AMF, a adăugat acesta."
+org:country_of_headquarters(e1,e2)
+
+
+18193	"Ministrul de <e1> Interne </e1>, creștin-democratul <e2> Mario Scelba </e2>, a raportat Parlamentului în ziua următoare că, după cât puteau determina polițiștii, împușcăturile de la Portella della Ginestra nu aveau caracter politic."
+per:employee_of(e2,e1)
+
+
+18194	"<e1> Wen </e1> a mai afirmat că <e2> China </e2> va construi 50 de școli de prietenie China-Africa, va instrui directori și profesori pentru țările africane și va crește până în 2012 numărul burselor guvernamentale chineze pentru Africa."
+per:countries_of_residence(e1,e2)
+
+
+18195	"<e1> Arizona Federal Credit Union </e1> ( sau Arizona Federal ) este o cooperativă de credit federală asigurată, în valoare de 1,3 miliarde de dolari, pentru persoane fizice membre, cu sediul în <e2> Phoenix </e2>, Arizona, autorizată și reglementată sub autoritatea National Credit Union Administration ( NCUA )."
+org:city_of_headquarters(e1,e2)
+
+
+18210	"Echipa națională de fotbal a <e1> Danemarcei </e1> ( ) reprezintă Danemarca în fotbalul de asociație și este controlată de <e2> Danish Football Association </e2> ( DBU ), organismul de conducere pentru cluburile de fotbal organizate sub DBU."
+org:subsidiaries(e2,e1)
+
+
+18222	"Fiica sa, Anna Earl Jenks, a fost căsătorită cu <e1> Alexander Ramsey </e1>, primul guvernator teritorial al <e2> Minnesota </e2> și al doilea guvernator al statului Minnesota."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+18227	"Astăzi, <e1> Evergreen Group </e1> include Evergreen Marine Corporation, Evergreen International Corporation, <e2> EVA Air </e2>, Evergreen Aviation Technologies Corporation, Evergreen Air Services Corporation, Evergreen Air Cargo Services Corporation și Evergreen International Storage and Services Corporation."
+org:subsidiaries(e1,e2)
+
+
+18230	"Mwikuta a fost unul dintre primii <e1> zambieni </e1> care au jucat fotbal profesionist în străinătate atunci când a semnat cu clubul american <e2> Atlanta Chiefs </e2> în 1967, împreună cu Emment Kapengwe și Freddie Mwila."
+org:members(e2,e1)
+
+
+18232	"Dar Liz Forgan, președinta Heritage Lottery Fund - și a <e1> Scott Trust </e1>, care deține <e2> Guardian Media Group </e2> - a avertizat asupra unor dificultăți reale în abordarea identitară bazată pe valori propusă de Gordon Brown."
+org:subsidiaries(e1,e2)
+
+
+18241	"Hoshino, 50 de ani, i-a condus pe <e1> Hanshin Tigers </e1> la titlul în <e2> Central League </e2> -- primul al echipei după 18 ani -- în 2003."
+org:members(e2,e1)
+
+
+18242	"În timp ce era student la California State University Fresno, Salinas și-a publicat prima carte, Crazy Gypsy, care s-a vândut bine și i-a adus reputația atât de poet chicano, cât și de unul dintre liderii „ școlii <e1> Fresno </e1> ” de poeți, care îi includea pe <e2> Gary Soto </e2>, Ernesto Trejo, Leonard Adame și alții."
+per:employee_of(e2,e1)
+
+
+18243	"Potrivit informațiilor obținute de serviciul de informații macedonean, atacul a fost efectuat de peste 600 de insurgenți NLA sprijiniți de voluntari din <e1> Kosovo Protection Corps </e1>, care în timpul nopții au trecut din orașul Krivenik din <e2> Kosovo </e2> frontiera macedoneană."
+org:country_of_headquarters(e1,e2)
+
+
+18245	"Psycho Active este albumul de debut al rapperului din <e1> Sacramento </e1>, <e2> X-Raided </e2>."
+per:cities_of_residence(e2,e1)
+
+
+18254	"A fost angajat la Methodist DeBakey Heart Center din <e1> Houston </e1>, Texas, și profesor de chirurgie cardiotoracică la <e2> Baylor College of Medicine </e2>."
+no_relation
+
+
+18267	"Compania petrolieră și de gaze de stat a <e1> Indoneziei </e1>, <e2> Pertamina </e2>, va întreprinde anul acesta șase proiecte de explorare petrolieră în Ecuador, a declarat luni unul dintre directorii săi."
+org:country_of_headquarters(e2,e1)
+
+
+18278	"<e1> Nur Muhammad Taraki </e1> a devenit atât președinte, cât și prim-ministru al <e2> Afganistanului </e2>, în timp ce Hafizullah Amin a devenit viceprim-ministru al Afganistanului și, din mai 1979, prim-ministru."
+per:employee_of(e1,e2)
+
+
+18296	"Cei 266 de primii absolvenți ai UMK de la Faculty of Agro Industry and Natural Resources ( 42 de persoane ) ; Faculty of Entrepreneurship and Business ( 83 de persoane ) și Faculty of Creative Technology and Heritage ( 141 de persoane ) au primit diploma de licență a facultăților lor la prima ceremonie de absolvire a <e1> UMK </e1>, care a avut loc la un hotel din Kota Bharu, <e2> Kelantan </e2>, la 19 septembrie 2011."
+org:country_of_headquarters(e1,e2)
+
+
+18300	"<e1> Graham </e1> și-a menținut opoziția în timp ce membrii republicani ai legislativului din <e2> Florida </e2> promovau planuri pentru a aduce platformele mai aproape de țărm."
+per:employee_of(e1,e2)
+
+
+18305	"<e1> Capital Division </e1> a fost o formațiune militară a armatei <e2> Republicii Coreea </e2> în secolul al XX-lea."
+org:subsidiaries(e2,e1)
+
+
+18320	"<e1> George Axelrod </e1> ( 9 iunie 1922 - 21 iunie 2003 ) a fost un scenarist, producător, <e2> dramaturg </e2> și regizor de film american, cunoscut mai ales pentru piesa sa The Seven Year Itch ( 1952 ), adaptată ulterior într-un film omonim cu Marilyn Monroe."
+per:title(e1,e2)
+
+
+18328	"Unii au fost încercuiți separat în jurul monumentului The Cenotaph, unde Charlie Gilmour, fiul adoptiv al chitaristului Pink Floyd <e1> David Gilmour </e1> și student la Girton College, <e2> Cambridge </e2>, a fost fotografiat balansându-se de un drapel Union Flag pe memorial ; ulterior și-a cerut scuze, susținând că nu și-a dat seama că era The Cenotaph."
+per:cities_of_residence(e1,e2)
+
+
+18336	"Reflectând asupra acestei epoci în notele de copertă ale compilației MCA din 1991 Track Record : The Guess Who Collection, <e1> Burton Cummings </e1> a scris : Kurt Winter este, alături de Brother, cea mai bună trupă din toate timpurile care a existat vreodată în <e2> Winnipeg </e2>."
+no_relation
+
+
+18338	"Alte exemple de jocuri inovatoare sunt <e1> Atari Games </e1> - Paperboy din 1984, unde scopul este livrarea cu succes a ziarelor către clienți - și Phozon al <e2> Namco </e2>, unde obiectivul este duplicarea unei forme afișate în mijlocul ecranului."
+no_relation
+
+
+18342	"<e1> Chain Reaction </e1> a fost o casă de discuri germană fondată în 1995 de membri ai <e2> Basic Channel </e2>, Moritz Von Oswald și Mark Ernestus."
+no_relation
+
+
+18356	"<e1> El </e1> a reformat ideologia marxist-leninistă anti-revizionistă a Partidului Muncii din <e2> Albania </e2> în social-democrație pentru succesorul său, Partidul Socialist din Albania."
+no_relation
+
+
+18359	"Prezentat mai întâi de Charles Wheeler și difuzat inițial din studiourile Westminster ale <e1> BBC </e1> de la Millbank și apoi de la BBC Television Centre, Dateline London vine acum din studioul canalului <e2> BBC News </e2> de la Broadcasting House."
+org:members(e1,e2)
+
+
+18361	"<e1> Pacific Hills Christian School </e1> este o școală independentă mixtă de zi, situată în suburbia <e2> Dural </e2>, în Hills District din Sydney, New South Wales, Australia."
+org:city_of_headquarters(e1,e2)
+
+
+18368	"<e1> Italia </e1> nu organizează expulzări colective ale imigranților ilegali, a declarat ministrul de interne <e2> Giuliano Amato </e2>, răspunzând comentariilor făcute mai devreme marți de președintele francez Nicolas Sarkozy."
+per:employee_of(e2,e1)
+
+
+18369	"De asemenea, a petrecut timp pe Capitol Hill, servind ca fellow în biroul senatorului de <e1> Connecticut </e1>, <e2> Joe Lieberman </e2>, unde principala sa preocupare a fost dezvoltarea economică și politicile publice."
+per:employee_of(e2,e1)
+
+
+18385	"<e1> Bard College </e1> a fost fondat în <e2> 1860 </e2> ca St. Stephen's College și este un colegiu privat de arte liberale din Annandale-on-Hudson, New York."
+org:founded(e1,e2)
+
+
+18386	"Spartan Squad este condusă de Associated Students și este deschisă tuturor studenților de licență și master înscriși la <e1> San Jose </e1> <e2> State </e2>."
+org:city_of_headquarters(e2,e1)
+
+
+18388	"Familia sa s-a mutat în Marea Britanie în 1919, iar el a fost educat în <e1> Anglia </e1> ( la <e2> Sidcot School </e2> din Somerset ) în timpul tinereții sale."
+org:country_of_headquarters(e2,e1)
+
+
+18392	"Dacă ar fi lăsați în voia lor, libanezii ar distruge <e1> Libanul </e1>, a spus Hilal Khashan, profesor de științe politice la <e2> American University of Beirut </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+18404	"<e1> King Henry VIII School </e1> este o școală independentă mixtă situată în Coventry, <e2> Anglia </e2>, cuprinzând o școală secundară ( 11-18 ani ) și o școală pregătitoare asociată ( 3-11 ani )."
+org:country_of_headquarters(e1,e2)
+
+
+18406	"Când trapa se va deschide, va începe o nouă eră în transportul spațial, a spus <e1> Elon Musk </e1>, CEO al <e2> SpaceX </e2>."
+org:top_members/employees(e2,e1)
+
+
+18408	"Votul este programat să aibă loc la ședința WADA Foundation Board de sâmbătă, dar joi guvernele europene au declarat că sunt nemulțumite că politicianul australian John Fahey este singurul candidat care să-i succeadă lui Dick <e2> Pound </e2> din <e1> Canada </e1>."
+per:countries_of_residence(e2,e1)
+
+
+18410	"Canberra Commission on the Elimination of Nuclear Weapons a fost inițiată de prim-ministrul Australiei, <e1> onorabilul </e1> <e2> Paul Keating </e2>, în noiembrie 1995, pentru a delibera asupra problemelor proliferării nucleare și a modului în care lumea poate fi eliberată de armele nucleare."
+per:title(e2,e1)
+
+
+18413	"<e1> Marc Garneau </e1>, primul canadian în spațiu și fost șef al Canadian Space Agency, a declarat joi pentru <e2> Canada </e2> AM de la CTV că guvernul a luat decizia corectă."
+per:country_of_birth(e1,e2)
+
+
+18430	"<e1> Masiello </e1> conduce, de asemenea, casa de discuri <e2> Alternative Route Recordings </e2>."
+per:employee_of(e1,e2)
+
+
+18453	"<e1> Papandreou </e1> s-a născut pe insula Chios, Grecia, fiind fiul Zofiei ( Sofia ) Mineyko și al importantului politician liberal <e2> grec </e2> George Papandreou."
+per:origin(e1,e2)
+
+
+18456	"Era fiul lui <e1> Loukas Kanakaris-Roufos </e1> și membru al familiei Rouphos, care descindea din Sicilia și din restul sudului <e2> Italiei </e2>, și care a dat politicieni din Patras și Achaea."
+per:countries_of_residence(e1,e2)
+
+
+18463	"Agențiile de știri îl citează pe prim-ministrul <e1> Mikhail Fradkov </e1> spunând că <e2> Rusia </e2> își va reduce taxa la exporturile de petrol către Belarus la 53 de dolari pe tonă, de la 180 de dolari."
+per:employee_of(e1,e2)
+
+
+18465	"Născut la <e1> Chelsea and Westminster Hospital </e1>, Belcher a crescut în <e2> Tadworth </e2>, Surrey, și a urmat Walton-on-the-Hill Primary School."
+org:city_of_headquarters(e1,e2)
+
+
+18467	"În mai 2010, și-a oferit demisia <e1> președintelui </e1> <e2> Lee Myung-bak </e2>, deși aceasta nu a fost acceptată."
+per:title(e2,e1)
+
+
+18471	"<e1> The National </e1> Herald este un săptămânal greco-american în limba engleză din <e2> New York </e2>, fondat în 1997."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+18472	"Rapperul Will Smith ( The Fresh Prince ) l-a întâlnit pe <e1> DJ Jazzy Jeff </e1> în timp ce încerca să-și facă un nume pe scena locală de hip hop din West <e2> Philadelphia </e2>."
+per:cities_of_residence(e1,e2)
+
+
+18480	"În timp ce studia în <e1> Chicago </e1>, rabinul Marcus a urmat <e2> Northeastern Illinois University </e2>."
+org:city_of_headquarters(e2,e1)
+
+
+18497	"Sammy Kershaw, <e1> Eddy Raven </e1>, <e2> Jo-el Sonnier </e2> și trupa River Road sunt toți originari din Acadiana, care au ajuns ulterior la faimă națională și au vândut milioane de discuri prin marile case de discuri din Nashville."
+no_relation
+
+
+18500	"<e1> DC Chaudhary </e1> și-a continuat studiile de drept la University of Minnesota Law School din <e2> Minneapolis </e2>, Minnesota."
+per:cities_of_residence(e1,e2)
+
+
+18502	"La 7 octombrie, Gambetta a părăsit Parisul cu un balon cu aer cald și a ajuns în orașul Tours, de unde el și adjunctul său, <e1> Charles de Freycinet </e1>, au condus războiul în toată <e2> Franța </e2> neocupată."
+per:countries_of_residence(e1,e2)
+
+
+18504	"Crescut ca batalion al Australian Imperial Force ( AIF ) în martie 1915, ca parte a Brigăzii a 5-a a <e1> Diviziei a 2-a </e1>, Batalionul 18 a fost format la Liverpool, <e2> New South Wales </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+18508	"Notă : <e1> Memphis Slim </e1> a compus muzică sub numele de <e2> Peter Chatman </e2>, care era de fapt numele tatălui său ; pe albumul original, creditul pentru compozitor este tipărit greșit ca P. Chapman."
+per:alternate_names(e1,e2)
+
+
+18514	"<e1> Michelle Wright </e1> este al doilea album de studio al artistei canadiene de muzică country Michelle Wright și a fost lansat la 17 iulie 1990 la <e2> Savannah </e2> Records."
+per:employee_of(e1,e2)
+
+
+18521	"<e1> Bailey Rae </e1> s-a născut în Leeds, West Yorkshire, <e2> Anglia </e2>, dintr-un tată din Saint Kitts și o mamă englezoaică, fiind cea mai mare dintre trei fiice, alături de surorile sale Candice Bailey și actrița Rhea Bailey."
+per:country_of_birth(e1,e2)
+
+
+18530	"<e1> Face to Face </e1> își are începuturile în <e2> 1988 </e2>, când solistul/chitaristul Trever Keith, basistul Matt Riddle și bateristul Rob Kurth au format o trupă locală de metal numită Zero Tolerance."
+org:founded(e1,e2)
+
+
+18531	"Balmaceda s-a născut în <e1> Santiago </e1>, Chile, fiind fiul lui <e2> Manuel Balmaceda </e2> și al Emiliei de Toro Herrera."
+per:cities_of_residence(e2,e1)
+
+
+18532	"Potrivit unui interviu LiveDaily cu vocalistul principal al <e1> Relient K </e1>, <e2> Matt Thiessen </e2>, Thiessen a contribuit cu aproximativ patru cântece la acest album al lui Jack's Mannequin."
+per:employee_of(e2,e1)
+
+
+18535	"<e1> Team Losi </e1> ( denumit și <e2> Losi </e2>, Team Losi Racing sau TLR ) este un producător american de mașini radiocomandate fondat de Gil Losi la sfârșitul anilor 1980 și deținut de Horizon Hobby."
+per:alternate_names(e1,e2)
+
+
+18558	"La începutul lui 2013, dl. Charoen Sirivadhanabhakdi a adăugat <e1> Fraser and Neave </e1> Limited, un conglomerat din industria alimentară și a băuturilor, a berii, a proprietăților și a publicațiilor, din <e2> Singapore </e2>, la imperiul său de băuturi și proprietăți."
+org:country_of_headquarters(e1,e2)
+
+
+18562	"Aceste scrisori tratează în principal despre Thompson și editorul său de la Random House, Jim Silberman, corespondența sa cu Oscar Zeta Acosta și relația sa mereu fluctuantă cu <e1> Jann Wenner </e1>, fondatorul <e2> Rolling Stone </e2>."
+org:founded_by(e2,e1)
+
+
+18567	"Locuitorii din Iowa l-au trimis din nou pe <e1> el </e1> în Senatul SUA în 1990, 1996 și din nou în 2002, făcându-l pe primul democrat din <e2> Iowa </e2> care a obținut vreodată un al patrulea mandat de senator."
+per:employee_of(e1,e2)
+
+
+18584	"Divizia a fost creată în 1922 și poartă numele lui Sir <e1> Edmund Barton </e1>, primul prim-ministru al <e2> Australiei </e2>."
+per:country_of_birth(e1,e2)
+
+
+18603	"<e1> El </e1> a construit drumuri și poduri pentru a dezvolta infrastructura din <e2> Veracruz </e2>, deoarece era unul dintre principalele porturi ale Mexicului la acel moment."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+18627	"Solicitările de comentarii din partea lui <e1> Sanders </e1>, transmise atât prin <e2> NFL Network </e2>, cât și prin News-Press, nu au avut succes."
+no_relation
+
+
+18636	"Cei 3000 de mineri care au rămas blocați sub pământ la mina Elandsrand a <e1> Harmony Gold </e1> reprezintă mai mult decât un semnal de alarmă pentru industrie și reflectă problemele mai largi cu care se confruntă <e2> minerii </e2> din Africa de Sud."
+no_relation
+
+
+18642	"Li, de asemenea vicepreședinte al Comitetului Național al Chinese People's Political Consultative Conference ( CPPCC ), efectuează o vizită la invitația lui Nevzat Pakdil, vicepreședinte al Marii Adunări Naționale a Turciei, și a lui <e1> Marios Garoyian </e1>, președinte al <e2> Camerei </e2> Reprezentanților din Cipru."
+per:employee_of(e1,e2)
+
+
+18646	"Alți membri ai executivului îi includeau pe <e1> Donald Sangster </e1>, doamna Rose Leon Morris Cargill ( toți din <e2> Jamaica </e2> ) și Bhadase Maraj ( Trinidad )."
+per:country_of_birth(e1,e2)
+
+
+18663	"Partidul <e1> Comunist </e1> al Rusiei spune că Gennady Yanayev, conspiratorul loviturii de stat care s-a autodeclarat pentru scurt timp președinte al Uniunii Sovietice în locul lui <e2> Mikhail Gorbachev </e2>, a murit la vârsta de 73 de ani."
+per:employee_of(e2,e1)
+
+
+18671	"A fost un critic constant al fostului PCB și de curând a refuzat oferta de a-l înlocui pe fostul antrenor <e1> Geoff Lawson </e1> după ce <e2> australianul </e2> a fost demis, invocând motive familiale."
+per:origin(e1,e2)
+
+
+18677	"Acest lucru l-a determinat pe prim-ministrul <e1> Japoniei </e1>, <e2> Ryutaro Hashimoto </e2>, să îndemne public Peru să se abțină de la orice riscuri inutile care ar putea pune în pericol viața ostaticilor."
+per:countries_of_residence(e2,e1)
+
+
+18689	"Abbott a declarat marți că Howard Strickland, director sportiv adjunct la UMass, dr. Joel Gore, directorul medicinei cardiovasculare de la <e2> centru </e2>, i-a spus lui John Calipari, antrenorul Minutemen, că Camby poate juca după ce <e1> Howard </e1>, în vârstă de 70 de ani, a fost externat duminică din Royal North Shore Hospital din <e2> Sydney </e2>, ceea ce în Australia este Ziua Tatălui."
+per:cities_of_residence(e1,e2)
+
+
+18692	"Echipa de fotbal <e1> Jacksonville </e1> State Gamecocks din 2012 a reprezentat <e2> Jacksonville State University </e2> în sezonul de fotbal NCAA Division I FCS din 2012."
+org:city_of_headquarters(e2,e1)
+
+
+18693	"Când Ellen Johnson Sirleaf a câștigat alegerile, <e1> Dr. Korto </e1> a fost numită ministru al <e2> Educației </e2> și și-a preluat funcția în ianuarie 2006, părăsind Fundația pentru a evita un conflict de interese."
+per:employee_of(e1,e2)
+
+
+18702	"Inițiativa a fost dezvoltată prin parteneriate cu terți și instituții educaționale, inclusiv University of Jordan, <e1> Princess Sumaya University for Technology </e1> ( PSUT ), <e2> Philadelphia University </e2>, King Fahd University of Petroleum and Minerals ( KFUPM ) și German Jordanian University."
+no_relation
+
+
+18707	"<e1> Saeta TV </e1> Channel 10, fondat în 1956 de <e2> Raul Fontaina </e2>, este primul canal de televiziune uruguayan și al patrulea din America Latină; acronimul înseamnă SAETA Sociedad de Emisoras de y Anexos."
+org:founded_by(e1,e2)
+
+
+18726	"<e1> Ray Williams </e1> ( născut în 1947 la Londra, <e2> Anglia </e2> ) este producător/editor muzical."
+per:country_of_birth(e1,e2)
+
+
+18727	"În urma victoriei lui <e1> Viktor Yanukovych </e1> în alegerile prezidențiale din 2010, Azarov i-a succedat lui Yanukovych ca lider al <e2> Party of Regions </e2> și a fost numit prim-ministru cu puteri depline în martie 2010."
+per:employee_of(e1,e2)
+
+
+18731	"<e1> United Church </e1> a fost fondată în 1925 ca o fuziune a patru denominațiuni protestante : Methodist Church of Canada, Congregational Union of Ontario and Quebec, două treimi din congregațiile Presbyterian Church din <e2> Canada </e2> și Association of Local Union Churches, o mișcare predominant din preerii."
+org:country_of_headquarters(e1,e2)
+
+
+18734	"Trebuie menționat, de asemenea, că bateristul Korn, <e1> bateristul </e1> <e2> Ray Luzier </e2>, a înregistrat tobele pe albumul de debut."
+per:title(e2,e1)
+
+
+18742	"Având în vedere că Van Halen pare incapabilă să facă orice într-o manieră convențională, cuvintele reuniunea Van Halen nu sunt întru totul exacte, deoarece basistul original Michael Anthony, presupus alungat din grup pentru înclinația sa de a se asocia și de a merge în turneu cu <e1> Hagar </e1>, a fost înlocuit de fiul de 16 ani al lui Eddie, Wolfgang Wolfie <e2> Van Halen </e2>."
+no_relation
+
+
+18744	"Veteranul celui de-al Doilea Război Mondial și fost membru al <e1> Diviziei 45 Infanterie </e1>, Joseph E. Garland, prezintă Unknown Soldiers : Reliving World War II in Europe, o relatare a celui de-al Doilea Război Mondial văzut direct prin ochii Diviziei 45 Infanterie - care a servit în primele linii ale campaniilor Aliate din <e2> Sicilia </e2>, Italia, Franța și Germania."
+no_relation
+
+
+18749	"China Shipping Terminals, parte a China Shipping Group din Shanghai, care controlează de asemenea transportatorul global <e1> China Shipping Container Lines </e1>, a semnat un Memorandum of Understanding cu APM terminals, declarând intenția de a cumpăra o participație de 24 % în <e2> APM Terminals Zeebrugge </e2> din portul Bruges-Zeebrugge."
+no_relation
+
+
+18754	"A urmat <e1> St. Augustine High School </e1>, unde a fost un running back remarcabil pentru echipa de fotbal liceal <e2> St. Augustine </e2> Yellow Jackets."
+org:alternate_names(e1,e2)
+
+
+18758	"Fostul președinte italian <e1> Francesco Cossiga </e1>, care a dezvăluit existența Operațiunii Gladio, a declarat pentru cel mai vechi și mai citit ziar din <e2> Italia </e2> că atacurile teroriste de la 11 septembrie au fost organizate de CIA și Mossad și că acest lucru era cunoscut de agențiile globale de informații."
+per:country_of_birth(e1,e2)
+
+
+18772	"Anderson Cooper <e1> 360 </e1> de la CNN a difuzat pe 6 aprilie 2010 un reportaj despre <e2> Firehouse Subs </e2> Public Safety Foundation, în care fondatorii Firehouse Subs, Chris și Robin Sorensen, s-au întâlnit cu Francisco Tuttle, un tată salvat de Mt. Pleasant SC Fire Department folosind un ZOLL AutoPulse donat departamentului de Fundație anul trecut."
+org:members(e1,e2)
+
+
+18774	"Ministrul mediului din <e1> Canada </e1>, <e2> John Baird </e2>, a răspuns raportului spunând că guvernul va dota mai bine Garda de Coastă pentru a răspunde la scurgeri."
+per:countries_of_residence(e2,e1)
+
+
+18777	"Portrait of the Infante Don Carlos este o pictură în ulei din 1626/27 a lui Don Carlos al <e1> Spaniei </e1> ( fratele lui Philip IV al Spaniei ), realizată de <e2> Diego </e2> ca una dintre primele picturi pe care le-a produs în timpul șederii sale la Madrid."
+per:countries_of_residence(e2,e1)
+
+
+18779	"Descendenții regali ai reginei <e1> Victoria a Regatului Unit </e1> și ai regelui Christian IX al Danemarcei ocupă în prezent tronurile Belgiei, Danemarcei, Norvegiei, Spaniei, Suediei și ale <e2> Regatului Unit </e2>."
+per:countries_of_residence(e1,e2)
+
+
+18780	"<e1> Steel Pole Bath Tub </e1> a fost o trupă rock americană formată în 1986 în <e2> Bozeman </e2>, Montana, de Mike Morasky ( chitară/voce ) și Dale Flattum ( bas/voce )."
+no_relation
+
+
+18792	"Larry Moriarty ( născut la 24 aprilie 1958 în Santa Barbara, California ) este un fost jucător profesionist american de fotbal care a jucat running back timp de șase sezoane pentru <e1> Houston </e1> Oilers și Kansas City Chiefs ; a fost recrutat de Houston Oilers în runda a 5-a ( locul 114 la general ) a draftului NFL din <e2> 1983 </e2>."
+no_relation
+
+
+18794	"<e1> Bartholomew </e1> s-a născut la Londra și a emigrat în <e2> Statele Unite </e2> la vârsta de 10 ani, după ce a fost selectat să joace rolul principal în David Copperfield ( 1935 ) al MGM."
+per:countries_of_residence(e1,e2)
+
+
+18804	"Afacerea a fost finalizată la 2 decembrie 2004 ; <e1> Quebecor </e1> a oferit CHUM 46 de milioane de dolari canadieni și participația de 29,9 % a <e2> Sun Media </e2> în CP24 pentru CKXT."
+no_relation
+
+
+18809	"Ministrul italian al <e1> Apărării </e1>, <e2> Arturo Parisi </e2>, a declarat la televiziunea publică Rai că cei doi soldați italieni au fost cel mai probabil capturați de un grup independent."
+per:employee_of(e2,e1)
+
+
+18822	"Împreună cu <e1> Haksan Culture Company </e1> și Seoul Cultural Publishers, Daewon C.I. reprezintă peste 50 % din publicațiile de benzi desenate din <e2> Coreea de Sud </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+18824	"<e1> Sweyn Forkbeard </e1> a încercat să smulgă controlul asupra bisericii din <e2> Danemarca </e2> de sub Sfântul Imperiu Roman, iar drept urmare a fost calomniat de istoricii germani ai vremii."
+per:countries_of_residence(e1,e2)
+
+
+18826	"Stabilită inițial ca School of Commerce în 1902, <e1> ea </e1> este cea mai veche <e2> școală de afaceri </e2> din Anglia."
+per:alternate_names(e1,e2)
+
+
+18827	"Lucrările sale au fost expuse în <e1> Mexic </e1>, Galeria Clava Paris Carrousel du Louvre, la concursul anual de artă <e2> Clemente Orozco </e2> din Mexic și la muzeul Guggenheim din New York, pentru a numi doar câteva."
+per:country_of_birth(e2,e1)
+
+
+18831	"Ea se căsătorește cu Morris Meyerson și în cele din urmă se mută în Palestina pentru a lucra într-un kibbutz, deși curând ajung să plece, spre dezamăgirea <e1> Goldei </e1>, și se mută la <e2> Ierusalim </e2> și au doi copii, dar ambiția uriașă a Goldei îi îndepărtează curând pe ea și Morris, deși rămân căsătoriți până la moartea lui în 1951."
+per:cities_of_residence(e1,e2)
+
+
+18834	"<e1> Adlam </e1> a servit în Războiul de Independență al Americii ca și căpitan în armată, în <e2> Regimentul 40 de Infanterie </e2>."
+org:top_members/employees(e2,e1)
+
+
+18836	"Inițial un partid de centru-stânga ( cu intenții social-democrate, deși nu au avut niciodată o forță reală în sindicate ), la momentul fondării sale <e1> PSDB </e1> s-a deplasat spre centru după ce <e2> Fernando Henrique Cardoso </e2> a încheiat o alianță cu partidul de dreapta Liberal Front Party și a fost ales președinte al Braziliei."
+per:employee_of(e2,e1)
+
+
+18837	"<e1> Amblin Entertainment </e1> este o companie americană de producție de film și televiziune fondată de regizorul și producătorul Steven Spielberg și de producătorii de film Kathleen Kennedy și <e2> Frank Marshall </e2> în 1981."
+org:founded_by(e1,e2)
+
+
+18840	"Evenimentul are loc între 5 și 6pm în cadrul Faculty of Laws a <e1> UCL </e1> ( Bentham House ) în însoritul <e2> Bloomsbury </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+18843	"<e1> Mandatul său </e1> a fost de doar 50 de zile, oferindu-i recordul pentru cel mai scurt timp servit ca prim-ministru al <e2> Suediei </e2>."
+per:employee_of(e1,e2)
+
+
+18844	"<e1> Cooper Firearms of Montana </e1> a fost fondată în 1990 de <e2> Dan Cooper </e2> și alți doi foști angajați ai Kimber of Oregon."
+org:founded_by(e1,e2)
+
+
+18846	"<e1> Marco Simoncelli </e1> din <e2> Italia </e2>, pe o Gilera, a câștigat duminică Marele Premiu al Australiei la clasa 250cc, când cursa a fost oprită cu șase tururi înainte de final din cauza unui accident."
+per:country_of_birth(e2,e1)
+
+
+18859	"În iulie 2005 a plecat într-un turneu prin malluri și săli din întreaga <e1> Canada </e1>, sponsorizat de Solo Mobile ( Bell ), EckoRed și SPC, sponsorizând turneul lui <e2> Chante </e2> prin Canada, care a contribuit la creșterea gradului de conștientizare pentru serviciul de consiliere telefonică Kids Help Phone."
+per:countries_of_residence(e2,e1)
+
+
+18862	"Fiul lui Thomas Grey, al doilea marchiz de <e1> Dorset </e1>, și al Margaretei Wotton ; prin tatăl său, era strănepot al lui Elizabeth Woodville, regina lui <e2> Edward IV al Angliei </e2>, din prima ei căsătorie cu Sir John Grey of Groby."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+18863	"A fondat <e1> Bad Boy </e1> Records împreună cu <e2> Sean Combs </e2>, iar aceasta a devenit casa lui The Notorious B.I.G., Puffy Combs, Mase, 112 și Faith Evans."
+per:employee_of(e2,e1)
+
+
+18868	"New Soul a fost mixat și masterizat de <e1> S. Husky </e1> la Groundlift Studios, Reykjavik și <e2> Los Angeles </e2>."
+per:cities_of_residence(e1,e2)
+
+
+18869	"În octombrie 2010, <e1> Cecilia Ibru </e1>, fostul șef al <e2> Oceanic Bank </e2>, a fost condamnată la optsprezece luni de închisoare și obligată să cedeze peste 1 miliard de dolari pentru fraudă."
+org:top_members/employees(e2,e1)
+
+
+18876	"<e1> LJMU </e1> este membru fondator al Northern Consortium, o organizație caritabilă educațională deținută de unsprezece universități din nordul <e2> Angliei </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+18877	"<e1> Ea </e1> a rămas, de asemenea, directoare a Center of Excellence for Women's Studies de la <e2> University of Karachi </e2>."
+per:employee_of(e1,e2)
+
+
+18879	"Brion a clarificat ulterior statutul albumului într-un interviu pentru MTV News din ianuarie 2005 : a spus că <e1> Epic </e1> își dorea material în stilul albumului de debut al lui <e2> Apple </e2>, Tidal ( 1996 ), dar că, pus în fața Machine, pur și simplu nu li se părea o vânzare evidentă și ușoară."
+no_relation
+
+
+18884	"Curtea Constituțională a restabilit unul dintre numeroasele puncte juridice care fuseseră eliminate de centru-dreapta, a declarat ministrul <e1> Infrastructurii și Transporturilor </e1>, <e2> Antonio Di Pietro </e2>, fost magistrat din Milano."
+per:employee_of(e2,e1)
+
+
+18885	"<e1> Smith </e1> a fost antrenat de Ted Betley în Winwick, Anglia, înainte de a se muta la Calgary, Alberta, <e2> Canada </e2>, pentru a-și continua pregătirea sub Stu Hart."
+per:countries_of_residence(e1,e2)
+
+
+18888	"<e1> Gabrielle Chanel </e1> a lucrat până la moartea ei, în <e2> ianuarie 1971 </e2>, petrecându-și ultimele clipe în apartamentul său privat opulent de la The Ritz."
+no_relation
+
+
+18907	"<e1> Winn-Dixie </e1> Stores Inc. este un lanț american de supermarketuri cu sediul în <e2> Jacksonville </e2>, Florida."
+org:city_of_headquarters(e1,e2)
+
+
+18911	"L. J. <e1> Christen Middle School </e1> este o școală gimnazială situată în Laredo Independent School District din Laredo, <e2> Texas </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+18914	"<e1> China </e1> a refuzat orice contact la nivel înalt cu Japonia timp de cinci ani, până în 2006, din cauza vizitelor anuale ale prim-ministrului de atunci, <e2> Junichiro Koizumi </e2>, la un altar din Tokyo care venerează morții japonezi din război, inclusiv criminali de război."
+per:employee_of(e2,e1)
+
+
+18930	"Academia de Kooning <e1> Academy </e1> este parte a Hogeschool <e2> Rotterdam </e2>, o universitate de științe aplicate."
+org:subsidiaries(e2,e1)
+
+
+18931	"<e1> Dakota Power </e1> a devenit parte din Black Hills Power and Light, devenind în cele din urmă <e2> Black Hills Corporation </e2>."
+org:alternate_names(e2,e1)
+
+
+18939	"Președintele <e1> Nintendo </e1>, <e2> Satoru Iwata </e2>, i-a cerut lui Masahiro Sakurai să fie directorul jocului după conferință."
+org:top_members/employees(e1,e2)
+
+
+18943	"Romney a intervenit personal și pentru a ajuta la atragerea în stat sau menținerea în interiorul statului a unor mari angajatori, precum Bristol-Myers Squibb și divizia <e1> Gillette </e1> a <e2> Procter Gamble </e2>."
+org:subsidiaries(e2,e1)
+
+
+18959	"În 1998, a câștigat mai multe bătălii rap împotriva unor MC locali din liceele rivale din <e1> Kansas City </e1>, <e2> Mac Lethal </e2>."
+per:cities_of_residence(e2,e1)
+
+
+18968	"După sezonul 1999, ambii Kreklow au părăsit <e1> Cougars </e1>, dar nu au mers departe, exact două mile pe College Avenue din oraș, unde <e2> Wayne </e2> a preluat postul de antrenor principal la Missouri Tigers, iar Susan a devenit Director of Volleyball pentru Mizzou."
+no_relation
+
+
+18974	"Surat a fost și circumscripția celui de-al 7-lea prim-ministru al <e1> Indiei </e1>, <e2> Morarji Desai </e2>, care a fost deputat al acestei circumscripții timp de 5 mandate."
+per:origin(e2,e1)
+
+
+18982	"În 2001, ea și <e1> Chiaki Ishikawa </e1> s-au reunit sub numele <e2> See-Saw </e2>."
+per:employee_of(e1,e2)
+
+
+18983	"În 2004, după moartea părinților săi, <e1> Youngman </e1> s-a întors la Long Beach, California, și a produs albumul <e2> Mutant Press </e2> Idiots Rule cu Steve Loria ( Spirit ) la chitară bas și Phil Cohen ( The Heaters ) la tobe."
+per:employee_of(e1,e2)
+
+
+18984	"Paul Berenger a rămas viceprim-ministru al <e1> Mauritius </e1> timp de trei ani și, în urma acordului, <e2> Anerood Jugnauth </e2> a demisionat în septembrie 2003 după ce servise timp de trei ani."
+per:employee_of(e2,e1)
+
+
+18997	"A fost și ministru al Apărării al <e1> Pakistanului </e1> în guvernul de scurtă durată al lui <e2> Ibrahim Ismail Chundrigar </e2> în 1957."
+per:countries_of_residence(e2,e1)
+
+
+19003	"Deja cei mai mari producători de componente pentru calculatoare din lume, companiile din <e1> Taiwan </e1>, precum <e2> Compal Electronics </e2>, pe lângă Hon Hai și Quanta, și-au folosit expertiza pentru a se extinde pe piețe noi care utilizează multe dintre aceleași produse."
+org:country_of_headquarters(e2,e1)
+
+
+19015	"Câștigătorii din 2008, The Griffons, au obținut primul lor trofeu <e1> Currie Cup </e1> First Division după ce au câștigat finala Currie Cup First Division împotriva Platinum <e2> Leopards </e2> la Potchefstroom, pe 10 octombrie 2008, cu 31-26."
+no_relation
+
+
+19027	"La 7 mai, opoziția naționalistă ( până atunci condusă de John Latham ), cei șase disidenți laburiști ( care formaseră All for <e1> Australia League </e1> ) și Partidul Australian al fostului prim-ministru <e2> Billy Hughes </e2> ( un grup de foști naționaliști care fuseseră excluși pentru că au votat împotriva liniei de partid și au doborât guvernul naționalist al lui Stanley Bruce în 1929 ) s-au unit pentru a forma UAP."
+no_relation
+
+
+19028	"Ea a fost cea mai mare dintre cei doi copii ai lui Albert Gore Sr., membru al Camerei Reprezentanților SUA care ulterior a servit ca senator al SUA din <e1> Tennessee </e1>, și ai <e2> Pauline LaFon Gore </e2>, una dintre primele femei absolvente ale Vanderbilt University Law School."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+19030	"A predat la școala de medicină a Vanderbilt University, la ceea ce era atunci Bowman Gray School of Medicine de la Wake Forest University din Carolina de Nord și la ceea ce este astăzi <e1> University of Texas Southwestern Medical School </e1> din <e2> Dallas </e2>, Texas."
+org:city_of_headquarters(e1,e2)
+
+
+19035	"<e1> Akzo Nobel </e1> a făcut astăzi o ofertă convingătoare, care oferă valoarea integrală pentru <e2> ICI </e2>, reflectând perspectivele solide de creștere viitoare și oportunitățile strategice ale ICI, a declarat directorul executiv al ICI, John McAdam."
+org:top_members/employees(e2,e1)
+
+
+19055	"<e1> Kleiner Perkins Caufield Byers </e1> ( KPCB ) este o firmă de capital de risc situată pe Sand Hill Road în <e2> Menlo Park </e2>, în Silicon Valley."
+org:city_of_headquarters(e1,e2)
+
+
+19056	"<e1> Iron Horse Middle School </e1> este situată la 12601 Alcosta Blvd. ; <e2> San Ramon </e2>, CA 34583."
+org:city_of_headquarters(e1,e2)
+
+
+19057	"Mazzantini este căsătorit cu <e1> Elisa </e1> Facchini, medic veterinar care joacă și ca aripă pentru echipa națională feminină de rugby a <e2> Italiei </e2> și pentru echipa feminină Red Panthers Benetton Treviso."
+per:countries_of_residence(e1,e2)
+
+
+19061	"Între timp, la sfârșitul lui 2011, <e1> Ahmad Zia Massoud </e1>, Haji Mohammad Mohaqiq și Abdul Rashid Dostum au creat Frontul Național al <e2> Afganistanului </e2> ca reformare a United Front ( Northern Alliance ) pentru a se opune revenirii talibanilor la putere și pentru a cere reforme guvernului Karzai."
+per:countries_of_residence(e1,e2)
+
+
+19062	"<e1> Keating </e1> a fost ales pentru prima dată în House of Representatives la alegerile din 1969, ca membru laburist pentru <e2> Blaxland </e2> în New South Wales."
+per:cities_of_residence(e1,e2)
+
+
+19069	"Prima debarcare confirmată a unui <e1> european </e1> în Statele Unite continentale a fost realizată de Juan Ponce de ..., care a ajuns în 1513 pe un țărm luxuriant pe care <e2> el </e2> l-a numit La Florida."
+per:origin(e2,e1)
+
+
+19070	"Nu există departamente de psihologie critică, cu excepția programului Bachelor's Completion Program cu minor în Critical Psychology oferit la <e1> California Institute of Integral Studies </e1> din <e2> San Francisco </e2>, deși perspective critice sunt întâlnite uneori în universitățile tradiționale, poate mai ales în programele de psihologie comunitară."
+org:city_of_headquarters(e1,e2)
+
+
+19073	"La monumentul național dedicat nașterii lui <e1> George Washington </e1> din <e2> Westmoreland County </e2>, Virginia, și la Mount Vernon, vizitatorii au parte de sărbători aniversare pe tot parcursul weekendului de sărbătoare federală și până pe 22 februarie."
+no_relation
+
+
+19081	"O serie de concerte cu <e1> Lani Misalucha </e1> a început cu un turneu în SUA și Canada în septembrie 2008, înainte de a se muta la <e2> Manila </e2> în 2009."
+no_relation
+
+
+19084	"Majoritatea taxelor federale interne sunt administrate de <e1> Internal Revenue Service </e1>, care face parte din <e2> Department of the Treasury </e2>."
+org:subsidiaries(e2,e1)
+
+
+19094	"În ediția din 13 februarie 2006 a Western Standard, o rubrică de Ric Dolphin a citat un prieten de pescuit nenumit al lui <e1> Ralph Klein </e1> spunând : Odată ce <e2> Colleen Klein </e2> nu mai este soția premierului, revine la a fi doar încă o indiancă."
+per:spouse(e1,e2)
+
+
+19096	"<e1> Homewood-Flossmoor High School </e1> și-a deschis porțile în <e2> 1959 </e2>."
+org:founded(e1,e2)
+
+
+19106	"- Senatorii democrați Chuck Schumer din New York, <e1> John Breaux </e1> din <e2> Louisiana </e2> și Jeff Bingaman din New Mexico -- președinte al Senate Energy Committee -- se numără printre principalii beneficiari ai donațiilor politice ale Enron."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+19110	"Filmele misterioase, thrillerele, dramele și filmele horror tind să aibă intrigi și premise puternice, precum Last Tango in <e1> Paris </e1> ( 1972 ), Dressed to Kill ( 1980 ), Body Heat ( 1981 ), Angel Heart ( 1987 ), Basic <e2> Instinct </e2> ( 1992 ), Single White Female ( 1992 ), Color of Night ( 1994 ), Showgirls ( 1995 ), Leaving Las Vegas ( 1995 ), Different Strokes ( 1997 ), Wild Things ( 1998 ), Eyes Wide Shut ( 1999 ) și In the Cut ( 2003 )."
+no_relation
+
+
+19120	"Unele canale nu au fost lansate la 1 septembrie <e1> 1993 </e1>, ci au fost adăugate mai târziu ; inclusiv <e2> QVC </e2>, care a fost lansat la 1 octombrie 1993, și VH1, care a fost lansat la 1 octombrie 1994."
+org:founded(e2,e1)
+
+
+19123	"<e1> Brian May </e1> din <e2> Queen </e2>, Slash din Guns N' Roses și Velvet Revolver, The Edge din U2, Johnny Marr din The Smiths, toți îl citesc pe Gallagher ca influență majoră asupra stilului lor de a cânta, în timp ce Clapton îi atribuie meritul de a-l fi readus la blues."
+org:founded_by(e2,e1)
+
+
+19135	"În anii 1980, casa de discuri avea și o subsidiară de hip-hop numită <e1> Reality </e1> Records, care a lansat primele două albume ale lui <e2> Doug E. Fresh </e2>, printre alții."
+per:employee_of(e2,e1)
+
+
+19140	"Cântecul Demons este interpretat de <e1> Brian McFadden </e1>, un star irlandez pop care a devenit celebru în Europa și Australia ca parte a extrem de de succesului boyband <e2> Westlife </e2>."
+per:employee_of(e1,e2)
+
+
+19142	"King poate continua la <e1> CNN </e1> atât timp cât mai are suflare în corp -- președintele CNN News Group, <e2> Jim Walton </e2>, a spus la fel criticilor TV cu câteva luni în urmă la Pasadena, California."
+org:top_members/employees(e1,e2)
+
+
+19150	"În anii 1980, s-a luat decizia de a renova Government Buildings din <e1> Dublin </e1>, biroul <e2> Taoiseach </e2>."
+per:cities_of_residence(e2,e1)
+
+
+19152	"La 10 iulie 2012, în timpul negocierilor contractuale privind majorarea tarifelor de retransmisie, directorii furnizorului american de televiziune prin satelit DirecTV au abordat Viacom cu o nouă propunere și cu o cerere de a continua difuzarea a 17 dintre rețelele de televiziune ale <e1> Viacom </e1> ( inclusiv Nickelodeon, MTV, Logo și <e2> Comedy Central </e2> ) în timpul discuțiilor, dar nu au primit niciun răspuns, iar astfel Viacom a întrerupt transmisia către cei 20 de milioane de abonați DirecTV."
+org:subsidiaries(e1,e2)
+
+
+19165	"<e1> Mașina ei </e1> era parcată aproape de apartamentul ei din <e2> Paris </e2>, în arondismentul 16."
+per:cities_of_residence(e1,e2)
+
+
+19189	"Franks a spus că a fost onorat când Georgia Music Hall of Fame and Museum din Macon a prezentat o expoziție despre cariera sa în Skillet Licker, alături de alte personalități <e1> din Georgia </e1>, Alan Jackson, <e2> Travis Tritt </e2> și Trisha Yearwood, expusă între 1996-2007."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+19197	"După absolvire, <e1> Walton </e1> a devenit membru al firmei de avocatură care reprezenta Wal-Mart ; Conner and Winters din Tulsa, <e2> Oklahoma </e2>."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+19208	"Cel puțin 795 de persoane au murit în cutremurul și tsunamiul care au lovit <e1> Chile </e1>, potrivit unui nou bilanț publicat marți de președinta <e2> Michelle Bachelet </e2>."
+per:countries_of_residence(e2,e1)
+
+
+19228	"Anterior, el a fost Distinguished Professor of Law James Monroe, profesor de istorie și Elizabeth D. and Richard A. Merrill Research Professor la University of <e2> Virginia </e2> School of Law, unde <e1> el </e1> a activat."
+per:employee_of(e1,e2)
+
+
+19229	"La 21 iunie 2012, Community Communications - proprietarii WMFE - au anunțat că intenționează să vândă toate activele WMFE-TV, cu excepția facilităților de studio, către <e1> UCF </e1>, permițând canalului 24 să-și reia statutul de post PBS din zona centrală a <e2> Floridei </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+19262	"Până la 25 iunie 2008, a servit ca ministru al sănătății și serviciilor sociale din <e1> Quebec </e1> în guvernul lui <e2> Jean Charest </e2>."
+per:employee_of(e2,e1)
+
+
+19265	"Totuși, a fost în cele din urmă hirotonit și a oficiat ceremoniile de nuntă pentru Matt Deis din CKY și Erica Beckmann în noiembrie 2005 și pentru <e1> Bam Margera </e1> și <e2> Melissa </e2> Rothstein în februarie 2007."
+per:spouse(e1,e2)
+
+
+19266	"A apărut de asemenea alături de <e1> Troy Donahue </e1>, cu care <e2> ea </e2> a fost căsătorită timp de opt luni în 1964, în drama romantică Rome Adventure din 1962 și în westernul A Distant Trumpet din 1964."
+per:spouse(e2,e1)
+
+
+19268	"<e1> Divizia a 2-a </e1> a fost formată la Sendai, Miyagi, în ianuarie 1871, ca una dintre cele șase comenzi regionale create în cadrul noii <e2> Armate Imperiale Japoneze </e2>."
+org:subsidiaries(e2,e1)
+
+
+19283	"<e1> Erika Jo </e1> Heriges ( născută la 2 noiembrie 1986 în Angleton, Texas ), cunoscută simplu sub numele de scenă Erika Jo, este o artistă americană de muzică country care a fost declarată câștigătoarea sezonului 2005 al emisiunii TV <e2> Nashville Star </e2>."
+per:employee_of(e1,e2)
+
+
+19289	"A devenit și directorul House of Benefit din <e1> San Juan </e1> până în ziua morții <e2> sale </e2>."
+per:cities_of_residence(e2,e1)
+
+
+19297	"Cele două cântece scrise de <e1> John Fogerty </e1> au fost You Don't Owe Me și Back in the Hills ( <e2> Fantasy </e2> F-710 )."
+no_relation
+
+
+19335	"A fost făcut Cavaler Mare Cruce onorific al Royal Victorian Order de către <e1> regele </e1> <e2> George V al Regatului Unit </e2> la 8 iunie 1910."
+per:title(e2,e1)
+
+
+19339	"<e1> Wath Comprehensive School </e1> : A Language College este o școală secundară mixtă de pe Sandygate, în Wath-upon-Dearne, în districtul metropolitan <e2> Rotherham </e2>, South Yorkshire, Anglia."
+org:city_of_headquarters(e1,e2)
+
+
+19343	"<e1> Spring Arbor University </e1> este situată în <e2> Spring Arbor </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+19349	"Înainte de a fonda <e1> Broadcom </e1>, <e2> Henry Samueli </e2> conducea departamentul de inginerie de la University of California Los Angeles, iar cuplul continuă să sprijine UCLA School of Engineering and Applied Science și Henry Samueli School of Engineering de la University of California Irvine."
+org:founded_by(e1,e2)
+
+
+19350	"Pornind cu finanțarea inițială de CN pentru a deschide un atelier de producție a capacelor de sticle în Beijiao Shunde în <e1> 1968 </e1>, He Xiangjian ( ), fondatorul companiei, a <e2> transformat </e2> de atunci Midea într-una dintre cele mai de succes companii private din China, cu venituri totale declarate ale Grupului de 22,2 miliarde USD pentru 2011."
+org:founded(e2,e1)
+
+
+19364	"Sprinterul britanic decăzut Dwain Chambers pare hotărât să întoarcă spatele atletismului după ce a semnat sâmbătă pentru formația din <e1> NFL Europa </e1>, <e2> Hamburg Sea Devils </e2>."
+org:members(e1,e2)
+
+
+19379	"De atunci, a urcat rapid în ierarhia <e1> Puerto Rican Independence Party </e1> ( PIP ), servind ca Legislative Adviser pentru senatorul <e2> Manuel Orellana </e2> și Fernando, înainte de a fi ales Party Commissioner in Municipality Affairs și secretar general al PIP."
+per:employee_of(e2,e1)
+
+
+19382	"Hillsborough a fost locul de naștere, în 1804, al lui <e1> Franklin Pierce </e1>, al 14-lea președinte al <e2> Statelor Unite </e2> și singurul președinte din New Hampshire."
+per:country_of_birth(e1,e2)
+
+
+19391	"China și <e1> Vanuatu </e1> au promis marți să-și extindă cooperarea în timpul vizitei de stat în China a președintelui Vanuatu, <e2> Kalkot Mataskelekele </e2>."
+per:employee_of(e2,e1)
+
+
+19399	"Bargheer a vizitat <e1> Elveția </e1> în 1935 și l-a întâlnit acolo pe <e2> Paul Klee </e2>."
+per:countries_of_residence(e2,e1)
+
+
+19400	"Escadrila de comandă și control <e1> 119th Command and Control Squadron </e1> ( 119 CACS ) a United States Air Force este o unitate de control spațial situată la McGhee Tyson ANGB, <e2> Tennessee </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+19402	"Edmonton este sediul singurelor mari bănci canadiene aflate la vest de <e1> Toronto </e1> : <e2> Canadian Western Bank </e2> și ATB Financial, precum și al singurei cooperative de credit la nivel provincial, Servus."
+org:city_of_headquarters(e2,e1)
+
+
+19406	"Când s-a mutat în <e1> Seattle </e1> acum opt ani, autoritățile avertizau asupra unei recrudescențe a crimelor între bande, dar <e2> Brad </e2> a găsit puține informații locale despre bandele care alimentau această tendință."
+per:cities_of_residence(e2,e1)
+
+
+19431	"<e1> Clapton </e1> a adus în prim-plan influențele blues conduse de chitară în cadrul grupului ; părăsise <e2> The Yardbirds </e2> pentru a se concentra asupra bluesului."
+per:employee_of(e1,e2)
+
+
+19433	"Palatul <e1> Chokkanatha Nayak </e1>, cunoscut oficial acum drept Rani <e2> Mangammal </e2> Mahal, este un palat de la mijlocul secolului al XVII-lea construit de conducătorii Madurai Nayak."
+per:alternate_names(e2,e1)
+
+
+19436	"Tolinski este și director editorial al diviziei de muzică <e1> Future US </e1>, care include Guitar Aficionado și <e2> Revolver </e2>."
+org:subsidiaries(e1,e2)
+
+
+19441	"La alegerile municipale franceze din martie 2008, mai mulți primari proeminenți care erau membri ai coaliției Flosse-Temaru și-au pierdut funcțiile în municipalități-cheie din <e1> Polinezia Franceză </e1>, ceea ce a fost interpretat ca o dezaprobare a modului în care <e2> Gaston Tong Sang </e2>, al cărui partid fusese plasat pe primul loc de alegători la alegerile teritoriale din luna precedentă, fusese împiedicat să devină președinte al Polineziei Franceze de alianța de ultim moment dintre partidele lui Flosse și Temaru."
+per:country_of_birth(e2,e1)
+
+
+19444	"<e1> Jerry Lewis </e1> ( născut la 16 martie 1926 ) este un comedian, <e2> actor </e2>, cântăreț, producător de film, scenarist și regizor american."
+per:title(e1,e2)
+
+
+19447	"În ediția din 10 mai 1953 a <e1> Tulsa </e1> Daily World, <e2> McGuirk </e2> a spus : Are o șansă excelentă să ajungă în zona marilor câștiguri."
+no_relation
+
+
+19449	"În timpul carierei sale, Mason a fost președinte și CEO al Kelvinator Corporation ( 1928-1937 ), președinte și CEO al Nash-Kelvinator Corporation ( 1937-1954 ) și președinte și CEO al <e1> American Motors </e1> Corporation ( <e2> 1954 </e2> )."
+no_relation
+
+
+19470	"În ciuda acestui fapt, CSN Philadelphia este disponibil abonaților <e1> Comcast </e1> și Verizon FiOS din piața DMA/ADI New York din Ocean County, clienților Cablevision din apropiere din Allentown, din Monmouth County, sistemului Comcast din zona Lambertville din Hunterdon County și sistemului din zona Phillipsburg al <e2> Service Electric </e2> din Warren County."
+no_relation
+
+
+19476	"Prim-ministrul <e1> Marocului </e1>, <e2> Abbas El Fassi </e2>, a sosit între timp cu un avion ușor."
+per:employee_of(e2,e1)
+
+
+19479	"După ce unitatea a suferit pierderi grele în timpul bătăliei de la Shiloh și al campaniei lui Bragg din Kentucky, unitatea a petrecut cea mai mare parte a restului războiului consolidată pe teren cu Regimentul <e1> 6th Arkansas Infantry </e1> pentru a forma Regimentul 6th/7th Arkansas <e2> Infantry </e2>."
+org:members(e2,e1)
+
+
+19494	"Este cunoscut pentru primul președinte kenyan, <e1> Jomo Kenyatta </e1>, care provenea din această zonă, precum și pentru fiul său Uhuru Kenyatta, acum al 4-lea președinte al <e2> Kenyei </e2> și fost membru al parlamentului reprezentând circumscripția Gatundu South."
+per:country_of_birth(e1,e2)
+
+
+19503	"Ginx TV a fost lansat în august 2008 pe platforma de televiziune prin satelit <e2> Boom TV </e2> din <e1> România </e1>."
+org:country_of_headquarters(e2,e1)
+
+
+19515	"În 2004, Newcom Group a întreprins cercetări de fezabilitate pentru lansarea unor noi servicii interne de transport aerian în Mongolia : în ianuarie <e1> 2006 </e1> au fondat <e2> Eznis Airways </e2>, o subsidiară deținută integral."
+org:founded(e2,e1)
+
+
+19516	"Aceasta a dus și la condamnarea fondatorului <e1> Enron </e1>, Kenneth Lay, și a fostului director executiv <e2> Jeffrey Skilling </e2> pentru fraudă, conspirație și alte capete de acuzare."
+org:top_members/employees(e1,e2)
+
+
+19535	"<e1> Mary Louise Wilson </e1> ( născută la 12 noiembrie 1931, New Haven, Connecticut ) este o actriță americană de teatru, film și televiziune, câștigătoare a premiilor Tony și <e2> Drama Desk Award </e2>."
+per:title(e1,e2)
+
+
+19547	"Shahid Khudiram Metro Station este o stație a <e1> Kolkata Metro </e1> din Garia, un cartier sudic al <e2> Kolkata </e2>, India."
+org:city_of_headquarters(e1,e2)
+
+
+19548	"Printre aceștia s-au numărat primarul orașului New York, Fiorello La Guardia, editorialistul Franklin Pierce Adams, actorul-regizor George M. Cohan, dramaturgul-regizor George S. Kaufman, editorul <e1> New York </e1> World Herbert Bayard Swope, editorialistul Walter Winchell și actrița <e2> Tallulah Bankhead </e2>."
+per:employee_of(e2,e1)
+
+
+19583	"Este destinat elevilor din ultimul an de liceu pentru a studia un semestru la The College of <e1> William and Mary </e1> și pentru ca un absolvent William and Mary să predea la The <e2> Royal Hospital School </e2> timp de un an."
+no_relation
+
+
+19584	"<e1> Indian Institute of Technology Roorkee </e1> ( cunoscut în mod obișnuit ca IIT <e2> Roorkee </e2> sau IITR ), anterior University of Roorkee ( 1948-2001 ) și Thomason College of Civil Engineering ( 1853-1948 ), este o universitate publică situată în Roorkee, Uttarakhand, India."
+org:alternate_names(e1,e2)
+
+
+19594	"Jackson a urmat <e1> Butte College </e1> în <e2> California </e2> în 2000, unde a fost un jucător All-Conference, înregistrând 35 de recepții pentru 899 de yarzi și 8 touchdownuri."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+19595	"<e1> China CITIC Bank </e1> Corporation este brațul bancar al celei mai mari firme de investiții din China, <e2> CITIC Group </e2>, și unul dintre marii creditori comerciali din China."
+org:subsidiaries(e2,e1)
+
+
+19598	"Peste 85 de companii aeriene operează pe aeroportul cu două terminale și acesta este hubul principal al <e1> Cathay Pacific </e1>, Dragonair, <e2> Air Hong Kong </e2>, Hong Kong Airlines și Hong Kong Express."
+no_relation
+
+
+19601	"El a refuzat să spună cât a deviat <e1> Tata Motors </e1> către <e2> Jaguar Land Rover </e2> de când a cumpărat mărcile de la Ford Motor Co. pentru 2,3 miliarde de dolari, în iunie."
+org:subsidiaries(e1,e2)
+
+
+19611	"Sunny Boy a refuzat oferta și a semnat apoi cu <e1> Mshasho </e1> Records, deținută de <e2> The Dogg </e2>, un vechi prieten al lui Gazza."
+org:members(e1,e2)
+
+
+19612	"<e1> Qureshi </e1> a declarat luni pentru televiziunea Dawn News că <e2> Pakistan </e2> nu va negocia cu cei pe care îi consideră teroriști."
+per:countries_of_residence(e1,e2)
+
+
+19620	"Canalul este deținut și operat de <e1> Doordarshan </e1>, o rețea de televiziune a Prasar Bharati <e2> Broadcasting </e2> Corporation, și are sediul în New Delhi, India."
+org:subsidiaries(e2,e1)
+
+
+19622	"<e1> Smith </e1> avea trei surori mai mici, iar ele au stat la baza piesei sale autobiografice Michael Margaret Pat and Kate, prezentată inițial la Victory Gardens din <e2> Chicago </e2>."
+per:cities_of_residence(e1,e2)
+
+
+19625	"Echipa de fotbal <e1> Wagner Seahawks </e1> din 2012 a reprezentat <e2> Wagner College </e2> în sezonul de fotbal NCAA Division I FCS din 2012."
+org:subsidiaries(e2,e1)
+
+
+19634	"Lansat în același an ca Replicas ( sub numele Tubeway Army ), The Pleasure Principle a ajuns, de asemenea, pe locul 1 în <e1> Regatul Unit </e1> și a deschis drumul către succesul în topuri pentru o serie de formații synthpop precum Ultravox, <e2> The Human League </e2>, Depeche Mode și Orchestral Manoeuvres in the Dark."
+per:country_of_birth(e2,e1)
+
+
+19637	"Printre aceștia se numără <e1> Sadiq al-Mahdi </e1>, liderul partidului național sudanez <e2> Umma Party </e2>."
+per:employee_of(e1,e2)
+
+
+19644	"Van Nistelrooy, care a marcat 28 de goluri în 54 de selecții, nu a mai jucat pentru <e1> Țările de Jos </e1> de când <e2> Van Basten </e2> l-a lăsat pe bancă într-o înfrângere cu 1-0 în fața Portugaliei, care a pus capăt parcursului Oranje la Cupa Mondială din Germania."
+per:countries_of_residence(e2,e1)
+
+
+19649	"Medicii de la <e1> Norfolk and Norwich University Hospital </e1> din estul <e2> Angliei </e2> au analizat rezultatele a șase studii în care fie cusături de nailon, fie capse au fost folosite pentru a închide 683 de răni."
+org:country_of_headquarters(e1,e2)
+
+
+19653	"Inspirată de profesorul ei, fizicianul <e1> Ludwig Boltzmann </e1>, Meitner a studiat fizica și a devenit a doua femeie care a obținut un doctorat în fizică la <e2> University of Vienna </e2> în 1905 ( im inhomogenen )."
+per:employee_of(e1,e2)
+
+
+19659	"Deși <e1> ea </e1> nu a reușit niciodată să aibă o descoperire majoră într-o limbă străină, a rămas respectată și foarte populară în <e2> Finlanda </e2>, chiar și atunci când își petrecea mult sau aproape tot timpul în străinătate."
+per:country_of_birth(e1,e2)
+
+
+19663	"Pe lângă formația lor obișnuită, alcătuită din vocalist și o baterie de instrumente de percuție ( tobe mici, tom-tomuri, cinele, sticle de bere, cutii și altele ), grupul a adunat și un număr de muzicieni locali, inclusiv pianistul Willie Tee și <e1> chitaristul </e1> <e2> Snooks Eaglin </e2>, ca trupă de acompaniament numită New Orleans Project."
+per:title(e2,e1)
+
+
+19664	"De atunci, cei doi au consiliat și gestionat campanii în întreaga Europă și în Orientul Mijlociu, inclusiv campaniile de succes ale prim-ministrului Israelului Ariel Sharon, cancelarului Austriei Alfred Gusenbauer, prim-ministrului <e1> Bulgariei </e1>, <e2> Sergey Stanishev </e2>, prim-ministrului României Călin Popescu-Tăriceanu, prim-ministrului Kosovo Hashim și președintelui Serbiei Boris Tadic."
+per:countries_of_residence(e2,e1)
+
+
+19673	"Ea este profesoară la <e1> John Jay College of Criminal Justice </e1> al City University of New York, în Department of Physical Education and Athletics, predând fitness și înot polițiștilor și pompierilor din <e2> New York </e2>."
+org:city_of_headquarters(e1,e2)
+
+
+19683	"<e1> Caspar Weinberger </e1> a lucrat inițial pentru o firmă de avocatură din <e2> San Francisco </e2>."
+per:cities_of_residence(e1,e2)
+
+
+19685	"O replică pictată manual, în mărime naturală, a Tapiseriei de la Bayeux se află la <e1> University of West Georgia </e1> din <e2> Carrollton </e2>, Georgia, Statele Unite."
+org:city_of_headquarters(e1,e2)
+
+
+19691	"<e1> Fiica sa </e1>, Jackie Frazier-Lyde, este avocată și a lucrat în numele tatălui ei pentru a urmări sumele despre care susțineau că i se datorau într-o afacere imobiliară din <e2> Pennsylvania </e2>."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+19697	"Această mutare îi va oferi lui <e1> Notre Dame </e1> mai multă putere asupra finanțelor și curriculumului, pe măsură ce autoritatea este mutată de la Norfolk <e2> County Council </e2>."
+org:members(e2,e1)
+
+
+19711	"<e1> El </e1> plănuise inițial să construiască o casă cu aproximativ douăzeci de camere, dar după ce a vizitat alte câteva conace din centrul <e2> Kentucky </e2>, a decis să construiască o casă mult mai mare."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+19718	"Marca Jacob's este deținută de Valeo Foods în Irlanda și de <e1> United Biscuits </e1> în <e2> Regatul Unit </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+19724	"<e1> Craitor </e1> a fost reales pentru a treia oară ca membru pentru <e2> Niagara Falls </e2> în timpul alegerilor din Ontario din 2011, învingându-l pe candidatul progresist-conservator George Lepp la o diferență de 551 de voturi."
+per:cities_of_residence(e1,e2)
+
+
+19729	"În 2009, <e1> Air Jamaica </e1> a renunțat la sponsorizarea de titlu în favoarea <e2> Jamaica </e2> Tourist Board, iar festivalul a devenit cunoscut sub numele de Jamaica Jazz and Blues Festival."
+no_relation
+
+
+19743	"Născută și crescută în Kfarshima, <e1> Liban </e1>, <e2> ea </e2> și-a început cariera muzicală la începutul anilor 1970, când a participat la emisiunea de talente Studio El Fan pe Liban, la vârsta de 16 ani, și a câștigat medalia de aur pentru cea mai bună voce feminină."
+per:country_of_birth(e2,e1)
+
+
+19748	"A fost casa echipei de baschet <e1> Bayer </e1> Giants <e2> Leverkusen </e2>."
+org:members(e2,e1)
+
+
+19765	"A fost angajat la Office of Chief Counsel pentru <e1> Internal Revenue Service </e1> : <e2> Dallas District Counsel </e2> 1975-78 ; Baltimore District Counsel 1978-86 ; Office of Associate Chief Counsel International 1986-94."
+org:members(e1,e2)
+
+
+19772	"În iulie 2008, <e1> Navteq </e1> a încheiat o vânzare brută pe numerar de 8,1 miliarde de dolari către <e2> Nokia </e2>, generând un randament pozitiv de 255 % pentru acționari față de momentul IPO-ului Navteq."
+org:subsidiaries(e2,e1)
+
+
+19777	"<e1> Shahn </e1> și-a început drumul spre a deveni <e2> artist </e2> la New York, unde a fost mai întâi instruit ca litograf."
+per:title(e1,e2)
+
+
+19778	"Pe 26 octombrie <e1> 2004 </e1>, <e2> Wireless </e2> a fost achiziționată de Cingular Wireless, un joint venture între SBC Communications și BellSouth, pentru a forma cel mai mare operator de telefonie mobilă din Statele Unite la acel moment."
+no_relation
+
+
+19786	"Trupa Models a semnat cu <e1> Mushroom Records </e1>, iar <e2> Freud </e2> a devenit un apropiat al familiei șefului casei de discuri, Michael Gudinski, care a adus un omagiu muzicianului."
+per:employee_of(e2,e1)
+
+
+19792	"La 7 martie 1995, la un an după venirea BN la putere în <e1> Sabah </e1>, <e2> Musa </e2> a devenit directorul Sabah Foundation ( Yayasan Sabah ), un organism statutar din Sabah."
+per:employee_of(e2,e1)
+
+
+19796	"Inspirat de Grand Strategy Program al lui John Lewis Gaddis și Paul Kennedy de la Yale University, Hertog a finanțat programe similare la Duke University, <e1> William E. Macaulay Honors College </e1> de la <e2> CUNY </e2> și în alte locuri."
+org:subsidiaries(e2,e1)
+
+
+19805	"<e1> YTL Corporation </e1> ( YTL Corp ) a fost fondată de Tan Sri Dato' Seri ( Dr. ) <e2> Yeoh Tiong Lay </e2> în 1955."
+org:founded_by(e1,e2)
+
+
+19814	"Opoziția oficială a fost formată mai întâi de <e1> Canadian Alliance </e1>, condusă de <e2> Stockwell Day </e2>, apoi de Stephen Harper și apoi de partidul succesor, Partidul Conservator, condus de asemenea de Harper."
+org:members(e1,e2)
+
+
+19815	"-- Sen. american <e1> David Vitter </e1>, un republican din <e2> Louisiana </e2>, a recunoscut în iulie că numărul său de telefon din Washington se afla printre cele apelate cu câțiva ani în urmă de un serviciu de escortă."
+per:employee_of(e1,e2)
+
+
+19830	"US Airways Group operează <e1> US </e1> Airways împreună cu subsidiarele sale <e2> PSA Airlines </e2> Inc. și Piedmont Airlines Inc., care sunt deținute integral, dar comercializate sub marca US Airways Express."
+org:subsidiaries(e1,e2)
+
+
+19831	"<e1> Florida </e1> Atlantic University a disputat primul său meci intercolegial de baschet pe 18 noiembrie 1988 împotriva unei alte școli locale din Divizia II, <e2> Palm Beach Atlantic University </e2>."
+no_relation
+
+
+19833	"În preajma Jocurilor Olimpice din <e1> 2008 </e1> de la Beijing, el este pe cale să devină poate cel mai bun <e2> sprinter </e2> pe care l-au produs Statele Unite."
+no_relation
+
+
+19842	"În 1987, după ce Națiunile Unite au declarat <e1> Burma </e1> drept țară cel mai puțin dezvoltată, <e2> Ne Win </e2> a demisionat la 23 iulie 1988 din funcția de președinte al Burma Socialist Programme Party, aflat la putere, în plină revoltă împotriva regimului de partid unic."
+per:employee_of(e2,e1)
+
+
+19852	"Vreau să ajut umanitatea să facă un pas înainte prin îmbunătățirea nivelului nostru de cunoaștere, a declarat belgianul de 28 de ani Jerome Clevers la birourile <e1> European Space Agency </e1> ( ESA ) din Noordwijk, în vestul <e2> Țărilor de Jos </e2>, cu privire la încercarea sa de a face parte din studiul de izolare."
+org:country_of_headquarters(e1,e2)
+
+
+19855	"După patru înfrângeri separate, două eliminatorii IBF și o decizie de no contest, Cornelius Bundrage a obținut în sfârșit controversata sa luptă pentru titlu cu fostul campion mondial incontestabil la welter și actualul campion IBF la light middleweight <e1> Cory Spinks </e1>, pe 7 august 2010, la Scottrade Center, Saint Louis, <e2> Missouri </e2>, Statele Unite."
+no_relation
+
+
+19857	"<e1> Liberty </e1> Mutual a fost fondată în 1912 ca Massachusetts Employees Insurance Association ( MEIA ), după adoptarea unei legi de stat în <e2> Massachusetts </e2> care impunea angajatorilor să-și protejeze angajații prin asigurare de despăgubire pentru accidente de muncă, în 1911."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+19861	"<e1> Utah Army National Guard </e1> este o componentă a armatei <e2> Statelor Unite </e2> și a United States National Guard."
+org:members(e2,e1)
+
+
+19864	"Gable a găsit de lucru la mai multe companii teatrale de mâna a doua și astfel și-a făcut drum prin Midwest până la Portland, <e1> Oregon </e1>, unde a lucrat apoi ca vânzător de cravate în magazinul universal <e2> Meier Frank </e2>."
+org:stateorprovince_of_headquarters(e2,e1)
+
+
+19867	"Un lider al sindicalului francez <e1> du travail </e1> ( <e2> CGT </e2> ) în Africa de Vest, Bassirou începuse să promoveze ideea că sindicaliștii africani ar trebui să devină independenți de centrele franceze."
+org:alternate_names(e1,e2)
+
+
+19873	"<e1> Omni Air International </e1> Inc. este o companie aeriană charter din Statele Unite, cu sediul în Hangar 19, pe terenul Aeroportului Internațional Tulsa din Tulsa, <e2> Oklahoma </e2>, SUA."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+19900	"Bunny Wailer ( născut Neville O'Riley Livingston la 10 aprilie 1947, Jamaica ), cunoscut și ca Bunny Livingston și afectuos ca Jah B, este cântăreț, compozitor și percuționist și a fost membru original al grupului reggae <e1> The Wailers </e1>, alături de Bob Marley și <e2> Peter Tosh </e2>."
+per:employee_of(e2,e1)
+
+
+19907	"Fiica lui Kramer, Rona E. Kramer, a reprezentat districtul 14 al statului <e1> Maryland </e1> în Senatul statului între 2003 și 2011, iar fiul său, <e2> Benjamin F. Kramer </e2>, a reprezentat districtul 19 al Maryland în House of Delegates din 2007."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+19926	"Jack Rapke este un <e1> producător </e1> american de film care a produs filme precum filmul lui <e2> Robert Zemeckis </e2> din 2000, Cast Away."
+per:title(e2,e1)
+
+
+19930	"Actualul președinte al <e1> Sierra Leone </e1> este <e2> Ernest Bai Koroma </e2>."
+per:origin(e2,e1)
+
+
+19944	"În 1992, <e1> el </e1> și-a format propria casă de discuri, <e2> Fie </e2> !"
+per:employee_of(e1,e2)
+
+
+19956	"<e1> Spitalul </e1> este conceput ca centru medical de îngrijire super-terțiară în regiunea inferioară de nord a <e2> Thailandei </e2>."
+per:countries_of_residence(e1,e2)
+
+
+19960	"A fost <e1> unul </e1> dintre fondatorii studiului palinologiei, care avea să fie dezvoltat ulterior de <e2> Lennart von Post </e2>, precum și un pionier al primelor mișcări suedeze de conservare a naturii și ecologie."
+per:alternate_names(e2,e1)
+
+
+19961	"Pista Stony Brook University este pista/terenul de la Stony Brook University, servind drept casă pentru programul masculin și feminin de atletism al <e1> Stony Brook Seawolves </e1> din <e2> Division I </e2>."
+org:members(e2,e1)
+
+
+19975	"( De asemenea, în călătorie au fost <e1> Ted Danson </e1> și soția sa, <e2> Mary Steenburgen </e2> . )."
+per:spouse(e2,e1)
+
+
+19990	"A cântat de asemenea cu vocalistul Rudy Torres și bateristul <e1> Audie Desbrow </e1> ( <e2> Great White </e2> ) în Riff Raff, o trupă foarte populară în sudul Californiei în primele zile ale hard rock-ului și heavy metal-ului."
+per:employee_of(e1,e2)
+
+
+19993	"Cei 22,4 % ai lui Schumann au reprezentat cel mai bun rezultat pentru un candidat al unui partid minor în Mayo și a pierdut în fața lui <e1> Downer </e1> la numărarea în două partide cu doar 1,7 %, transformând Mayo într-unul dintre cele mai marginale electorate din <e2> Australia </e2>."
+per:countries_of_residence(e1,e2)
+
+
+19998	"În 2006, Johnson a jucat pentru <e1> North Sydney Bears </e1> în <e2> NSWRL </e2> Premier League."
+org:members(e2,e1)
+
+
+19999	"La 21 octombrie, republicanul din <e1> Minnesota </e1>, <e2> Rod Grams </e2>, a introdus în Senat un proiect de lege care solicita, de asemenea, baterea unei monede de un dolar cu un nou design."
+per:employee_of(e2,e1)
+
+
+20000	"S-a născut în Germania, unde și-a petrecut cea mai mare parte a copilăriei, iar mai târziu s-a mutat în <e1> Grecia </e1>; Sommer a urmat <e2> German School of Athens </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+20011	"Unii artiști de la casa de discuri <e1> Ghost Box Music </e1>, precum Belbury Poly și <e2> The Focus Group </e2>, se inspiră puternic din Machen."
+org:members(e1,e2)
+
+
+20016	"Una dintre firmele notabile din acest domeniu, bine-cunoscutul <e1> Canadian Tire </e1>, și-a început operațiunile în Toronto în <e2> 1922 </e2> și a devenit unul dintre cei mai mari retaileri din Canada."
+org:founded(e1,e2)
+
+
+20019	"Sâmbătă dimineață, uriașa alunecare de teren din zona El-Deweiqa, aproape de suburbia estică a orașului <e1> Cairo </e1>, <e2> Nasr </e2> City, a ras de pe fața pământului un număr de barăci din zona de mahala."
+org:subsidiaries(e1,e2)
+
+
+20021	"West Scranton, <e1> Scranton Prep </e1> și Holy Cross concurează toate sportiv în Lackawanna League din Pennsylvania, care face parte din District 2 al <e2> Pennsylvania </e2> Interscholastic Athletic Association."
+no_relation
+
+
+20023	"<e1> Gimson </e1> a fost primul guvernator al <e2> Singapore </e2> între 1946 și 1952, care a reinstalat administrația civilă în Singapore."
+per:countries_of_residence(e1,e2)
+
+
+20028	"<e1> Liverpool </e1> a produs un număr de cântăreți de muzică populară cu succes național și internațional în anii 1950, inclusiv staruri tradiționale pop precum Frankie Vaughan și <e2> Lita Roza </e2>, precum și unul dintre cei mai de succes artiști britanici de rock and roll, Billy Fury."
+no_relation
+
+
+20054	"În acel clip, <e1> el </e1> a vorbit despre surf la San Onofre cu James Arness, celebru din Gunsmoke, și cu tipi cu porecle precum Hammerhead după ce a ajuns în <e2> Los Angeles </e2> ca tânăr, în anii 1950, înainte ca surfingul să devină o modă."
+per:cities_of_residence(e1,e2)
+
+
+20056	"Aminul Huq, membru al Bangladesh Nationalist Party condus de fosta prim-ministră <e1> Khaleda Zia </e1>, a fost găsit vinovat de sprijinirea grupului Jumatul Mujahedeen <e2> Bangladesh </e2>, care a comis atentate cu bombă în ultimii ani."
+per:country_of_birth(e1,e2)
+
+
+20063	"STRAC a fost o denumire atribuită <e1> XVIII Airborne Corps </e1> de la <e2> Fort Bragg </e2>, North Carolina, în 1958."
+org:city_of_headquarters(e1,e2)
+
+
+20065	"La 15 septembrie 2007, un nou bloc de programe, <e1> KEWLopolis </e1>, a avut premiera ca un joint venture între DIC, CBS și <e2> American Greetings </e2>."
+org:subsidiaries(e2,e1)
+
+
+20067	"<e1> Sharada </e1> Srinivasan, profesor la National Institute of Advanced Studies, Bangalore, <e2> India </e2>, lucrează în domeniul studiilor științifice interdisciplinare în artă, arheologie, arheometalurgie și cultură și este, de asemenea, o apreciată interpretă de dans clasic Bharata Natyam."
+per:countries_of_residence(e1,e2)
+
+
+20072	"Cu primele două proiecte am făcut totul în <e1> Arizona </e1>, ceea ce mi-a făcut foarte convenabil pentru <e2> mine </e2> să cobor pur și simplu cu mașina până la studio."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+20073	"În cele din urmă, Radle a fost cunoscut cel mai bine pentru asocierea sa de o viață cu Eric Clapton, începând din 1969 cu Delaney and Bonnie and Friends și din 1970 cu <e1> Derek and the Dominos </e1>, înregistrând alături de bateristul <e2> Jim Gordon </e2>, chitaristul Duane Allman și claviaturistul Bobby Whitlock."
+per:employee_of(e2,e1)
+
+
+20075	"Clean Air Network ( <e1> CAN </e1> ) este o organizație independentă neguvernamentală concentrată exclusiv asupra problemei poluării aerului din <e2> Hong Kong </e2>."
+no_relation
+
+
+20082	"A fost copreședinte al grupului <e1> Union for Europe of the Nations </e1> din Parlamentul European, în care activa <e2> Fianna </e2>, până când aceasta s-a alăturat ELDR și, prin extensie, ALDE."
+org:members(e1,e2)
+
+
+20084	"Eseurile au rezultat din notele anterioare de informare ale lui Joseph către <e1> Henry Pelham </e1>, primul Lord al Trezoreriei și cancelar al <e2> Exchequer </e2>, la care Joseph se referă anonim în text doar ca „ omul mare și bun ”."
+per:employee_of(e1,e2)
+
+
+20092	"Adresându-se unei conferințe de presă comune coprezidate de ministrul pakistanez de externe <e1> Shah Mehmood Qureshi </e1>, Walter a spus că țara sa dorește să consolideze relațiile bilaterale cu <e2> Pakistan </e2>."
+per:employee_of(e1,e2)
+
+
+20115	"Când Howard Hampton a anunțat că se retrage din funcția de lider al <e1> New Democratic Party </e1> din Ontario în iunie 2008, DiNovo a fost una dintre cei patru MPP, alături de Michael Prue, Peter Tabuns și <e2> Andrea Horwath </e2>, ale căror nume au fost sugerate de insiders ai partidului ca posibili candidați la convenția de alegere a liderului Ontario NDP din 2009."
+per:employee_of(e2,e1)
+
+
+20122	"A venit la <e1> Tokyo </e1> cu intenția de a deveni pictor și a studiat sub îndrumarea faimoșilor Fujishima Takeji și <e2> Kuroda Seiki </e2>, dar a trebuit să renunțe la cariera artistică din cauza morții subite a tatălui său."
+per:cities_of_residence(e2,e1)
+
+
+20124	"Da REAList este al treilea album de studio al rapperului american <e1> Plies </e1>, lansat de <e2> Atlantic Records </e2> la 16 decembrie 2008 în America de Nord."
+per:employee_of(e1,e2)
+
+
+20129	"Brown a urmat <e1> Granby High School </e1> din <e2> Norfolk </e2>, Virginia, și a fost elev și sportiv cu literă la fotbal și baschet."
+org:city_of_headquarters(e1,e2)
+
+
+20139	"National Science Foundation a acordat două granturi, în valoare totală de peste 1 milion de dolari, către <e1> Bellevue College </e1> pentru a sprijini această abordare și pentru a dezvolta programe similare în alte community și technical colleges din statul <e2> Washington </e2>."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+20152	"Nu avea nicio ofertă de muncă în <e1> Arkansas </e1> și a fost angajată la <e2> University of Arkansas </e2> Law School din Fayetteville doar pentru că Bill preda deja acolo."
+org:stateorprovince_of_headquarters(e2,e1)
+
+
+20159	"Coloana sonoră conține și piesele Longing și Redemption ale muzicianului și actorului japonez <e1> Gackt </e1> și a fost lansată prin intermediul fostei case de discuri a artistului, <e2> Nippon Crown </e2>."
+per:employee_of(e1,e2)
+
+
+20161	"Campusul Arcadia Commons al <e1> KVCC </e1> din centrul orașului <e2> Kalamazoo </e2> include Anna Whitten Hall, Center for New Media și Kalamazoo Valley Museum."
+org:city_of_headquarters(e1,e2)
+
+
+20174	"<e1> Crosby </e1> a înregistrat fostul titlu ca duet cu Johnny Mercer pentru <e2> Decca </e2> Records."
+per:employee_of(e1,e2)
+
+
+20190	"Alberto Gutierrez, în vârstă de 33 de ani, a dat în judecată Los Angeles Unified School District, spunând că directorul <e1> San Fernando High School </e1>, unde fusese repartizat, a luat măsuri de represalii împotriva lui atunci când <e2> Gutierrez </e2> le-a cerut elevilor să gândească critic despre rolul Statelor Unite în războiul din Irak."
+org:top_members/employees(e1,e2)
+
+
+20192	"Contribuitori proeminenți la succesul lui <e1> Essendon </e1> în premiershipul din 1924 au inclus fundașul de colț <e2> Clyde Donaldson </e2>, follower-ul Norm Beckton, half back flanker-ul Roy Laing, follower-ul Charlie May și rover-ul Charlie Hardy."
+per:employee_of(e2,e1)
+
+
+20193	"Originea universității datează din <e1> 1928 </e1>, când a fost fondată <e2> Anhui University </e2>."
+org:founded(e2,e1)
+
+
+20194	"Primele grupuri de uliviști au fost formate în 1995 și 1996, în timpul campaniei pentru alegerile generale din 1996, de susținători apropiați ai lui <e1> Romano Prodi </e1>, care, la fel ca și el, nu erau membri ai niciunui partid din <e2> The Olive Tree </e2>."
+no_relation
+
+
+20195	"Alături de Paul Ginsborg, Marcello Flores, Sergio Luzzato, Claudio Pavone, Enzo Traverso etc., Ginzburg a semnat în ianuarie 2002 un apel împotriva unui proiect de lege prezentat de ministrul <e1> Justiției </e1>, <e2> Clemente Mastella </e2>, care urma să penalizeze în mod specific negarea Holocaustului."
+per:title(e2,e1)
+
+
+20199	"<e1> Samuel Prentiss </e1> ( 31 martie 1782 - 15 ianuarie 1857 ) a fost senator al Statelor Unite din <e2> Vermont </e2> și ulterior judecător federal al Statelor Unite."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+20209	"<e1> Caracas Stock Exchange </e1> sau Bolsa de Valores de <e2> Caracas </e2> ( BVC ) este o bursă de valori situată în Caracas, Venezuela."
+org:alternate_names(e1,e2)
+
+
+20211	"Totuși, deoarece versiunea finală nu era gata până la filmarea finalului ( care fusese de fapt filmat primul din cauza bugetului limitat ), a fost folosită varianta mult mai ușoară și mai tinerească a lui Previte și Capelli ca piesă de fundal, astfel încât actorii <e1> Patrick Swayze </e1> și Jennifer Grey și dansatorii să aibă ceva pe care să danseze ( <e2> Swayze </e2> avea să remarce mai târziu că era versiunea lui preferată, chiar și dintre toate remake-urile ulterioare )."
+per:alternate_names(e1,e2)
+
+
+20220	"Este una dintre cele două stații cele mai apropiate de <e1> Osaka University of Economics </e1>, precum și de stația Zuiko Yonchome de pe linia <e2> Osaka </e2> Municipal Subway Imazatosuji."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+20224	"( Toamna trecută, Alexandra Robbins a consemnat un fenomen similar în The Overachievers, o carte bazată pe anul petrecut urmărind elevii de la alma mater-ul ei, <e1> Walt Whitman High School </e1> din <e2> Bethesda </e2>, Md. )."
+org:city_of_headquarters(e1,e2)
+
+
+20225	"Grupurile de mediu au numit măsura, co-sponsorizată de colegul democrat al lui Kerry, senatorul <e1> Ron Wyden </e1> din <e2> Oregon </e2>, un moment de cotitură în lupta împotriva exploatării forestiere ilegale."
+per:employee_of(e1,e2)
+
+
+20227	"În prezent la <e1> University of Waterloo </e1>, el predă istoria Canadei, impactul american asupra <e2> Canadei </e2> și politica economică externă a Canadei în secolul al XX-lea."
+no_relation
+
+
+20237	"Kweller a declarat într-o revistă australiană că s-a despărțit recent de <e1> ATO </e1> și intenționează să lanseze viitorul LP doar prin <e2> propria sa </e2> casă de discuri, The Noise Co.."
+per:employee_of(e2,e1)
+
+
+20239	"Printre favoritele sale personale, Take it There ( cu <e1> Proof </e1> din <e2> D12 </e2> ) și Baby Girls, o scrisoare de dragoste pentru fiicele sale, arată un nivel ridicat atât în ceea ce privește subiectul, cât și muzicalitatea generală."
+org:members(e1,e2)
+
+
+20261	"O lucrare a Royal Stuart Society o numește pe <e1> Louisa Maria </e1> <e2> Prințesa </e2> de peste ape, o aluzie la titlul informal de Regele de peste ape al pretendenților iacobiți, niciunul dintre aceștia neavând alte fiice legitime."
+per:title(e1,e2)
+
+
+20264	"Potrivit comentariului de pe DVD, nici <e1> Roger Moore </e1>, coproductor necreditat, nici Robert S. Baker, <e2> producătorul </e2> creditat, nu au avut vreodată un contract în afară de o strângere de mână cu Lew Grade."
+per:employee_of(e1,e2)
+
+
+20268	"După ce a fondat <e1> Aftermath </e1> Entertainment în 1996, Dr. Dre l-a luat pe producătorul <e2> Mel-Man </e2> ca și coproducător, iar muzica sa a căpătat un sunet mai bazat pe sintetizatoare, folosind mai puține mostre vocale."
+per:employee_of(e2,e1)
+
+
+20277	"După moartea lui Reagan, serviciul poștal al <e1> Statelor Unite </e1> a emis în 2005 un timbru comemorativ dedicat președintelui <e2> Ronald Reagan </e2>."
+per:country_of_birth(e2,e1)
+
+
+20285	"La alegerile din 2007, promisiunea liderului <e1> Labor </e1>, <e2> Kevin Rudd </e2>, de a aborda marea provocare morală a timpului nostru, l-a ajutat să obțină victoria."
+per:employee_of(e2,e1)
+
+
+20292	"<e1> A. Philip Randolph Academies of Technology </e1>, cunoscută anterior sub numele de Northside Skills Center, este una dintre cele douăsprezece școli liceale din <e2> Jacksonville </e2>, Florida ( din totalul de nouăsprezece din rețeaua Duval County Public Schools ) care oferă curriculumul avansat și formarea de competențe din programele MAGNET ale comitatului Duval."
+org:city_of_headquarters(e1,e2)
+
+
+20294	"La început, cuplul a locuit în casa familiei <e1> Frida Kahlo </e1>, numită La Casa Azul ( Casa Albastră ), situată în districtul <e2> Mexico </e2> City."
+per:cities_of_residence(e1,e2)
+
+
+20296	"Eveniment anti-sclavie la <e1> Adrian College </e1>, Adrian, <e2> MI </e2>, SUA : profesorul David Batstone va susține prezentări despre sclavie și traficul de persoane și va arăta secvențe din filmul său A Concert End to Slavery."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+20297	"În mai 2011, înainte ca episoadele din primul sezon al My Babysitter's a Vampire să fie difuzate pe Disney Channel ( în Statele Unite ) și după ce anumite episoade au fost difuzate ca preview-uri pe Teletoon/T ( în <e1> Canada </e1> ), Secret Location, cu sprijinul Bell Broadcast and New Media Fund, a început să dezvolte un joc video pentru <e2> Teletoon </e2> și MBAV, numit Humans vs. Vampires in 3D."
+org:country_of_headquarters(e2,e1)
+
+
+20301	"Potrivit scriitorului de arhitectură Walt Lockley, Fundația și Fellowship nu ar fi existat sub nicio formă dacă <e1> Wright </e1> nu s-ar fi dus la operă cu un prieten într-o după-amiază de duminică din 1924, la Chicago, și nu s-ar fi așezat aproape de dansatoarea muntenegreană cu părul negru, <e2> dansatoarea </e2>."
+no_relation
+
+
+20306	"Relațiile dintre Lima și Tokyo s-au încălzit din 2007, când fostul președinte peruan <e1> Alberto Fujimori </e1> a pus capăt unui exil de șapte ani în <e2> Japonia </e2>."
+per:countries_of_residence(e1,e2)
+
+
+20311	"Echipa de fotbal <e1> Connecticut Huskies </e1> din 2012 a reprezentat University of Connecticut în sezonul de fotbal NCAA <e2> Division I FBS </e2> din 2012, ca membră a Big East Conference."
+org:members(e2,e1)
+
+
+20319	"<e1> Mitsuda </e1> s-a născut în Shunan, Yamaguchi, <e2> Japonia </e2>, la 21 ianuarie 1972 și a crescut în districtul Kumage."
+per:country_of_birth(e1,e2)
+
+
+20328	"În ianuarie 1928, Skelly a cumpărat Mid-Continent Aircraft Company din <e1> Tulsa </e1> și a redenumit-o <e2> Spartan Aircraft Company </e2>."
+org:alternate_names(e2,e1)
+
+
+20347	"Apoi au fost preluați ca prima trupă de pe noua afiliată Epitaph a lui <e1> Tim Armstrong </e1>, <e2> Hellcat </e2> Records, pentru un contract de 4 discuri."
+per:employee_of(e1,e2)
+
+
+20353	"<e1> Robert E. Lee High School </e1> este o școală secundară publică din Montgomery, <e2> Alabama </e2>, SUA, care deservește clasele 9-12."
+org:stateorprovince_of_headquarters(e1,e2)
+
+
+20357	"Hammond i-a spus mai târziu lui Robert Shelton că a decis să-l semneze pe <e1> Dylan </e1> pe loc și l-a invitat la birourile <e2> Columbia </e2> pentru o audiție mai formală de înregistrare."
+per:employee_of(e1,e2)
+
+
+20361	"1974 : Acționând în numele președintelui Chiang Kai-shek, vicepreședintele <e1> Yen Chia-kan </e1> primește acreditările generalului-maior Ismael D. Lapus ca ambasador al Filipinelor în <e2> Republica </e2> Chineză."
+no_relation
+
+
+20365	"În <e1> 2000 </e1>, a creat echivalentul federal al <e2> Bloc Pot </e2> Marijuana Party, care a prezentat candidați la alegerile federale."
+org:founded(e2,e1)
+
+
+20371	"La urma urmei, câștigarea de partea sa a unor persoane precum directorul din asigurări <e1> Tom Petway </e1> și dezvoltatorul John Rood poate propulsa o campanie la nivel de stat în <e2> Florida </e2> și poate produce milioane în contribuții de campanie."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+20375	"La 24 iunie 2010, când Julia Gillard a devenit prim-ministru al Australiei și <e1> lider </e1> al Partidului Laburist după demisia lui <e2> Kevin Rudd </e2>, Swan a fost ales fără opoziție pentru a deveni lider adjunct al Partidului Laburist și a depus ulterior jurământul ca al 14-lea viceprim-ministru al Australiei."
+per:title(e2,e1)
+
+
+20381	"Ea joacă pentru clubul RK <e1> Podravka </e1> <e2> Koprivnica </e2>."
+org:alternate_names(e1,e2)
+
+
+20389	"În loc să-l însoțească pe Sherman, el și cavaleriștii au fost însă atașați la <e2> Army of the Cumberland </e2> a generalului-maior <e1> George H. Thomas </e1> pentru campania Franklin-Nashville din noiembrie și decembrie 1864."
+org:top_members/employees(e2,e1)
+
+
+20394	"/ Și în omagiu adus Uniunii lor / <e1> National Association of Letter Carriers </e1> / fondată pe Plankinton Avenue, vizavi de acest loc, la 30 august <e2> 1889 </e2>."
+org:founded(e1,e2)
+
+
+20409	"De-a lungul unei istorii atletice care își are rădăcinile în anii 1920, Towson a trimis <e1> echipe </e1> și studenți-sportivi individuali la competițiile post-sezon ale <e2> NCAA </e2> la baseball, baschet, fotbal, golf, gimnastică, lacrosse, fotbal, înot, atletism și volei."
+org:members(e2,e1)
+
+
+20410	"S-a fuzionat cu Leonard Fairclough Son în <e1> 1982 </e1> pentru a forma <e2> AMEC </e2>."
+org:founded(e2,e1)
+
+
+20411	"La <e1> University of </e1>, Kohlrausch și-a documentat experimentele practice, rezultând cartea Leitfaden der praktischen Physik ( Ghid de fizică practică ), publicată în 1870 ca prima carte de acest tip în Germania, în timp ce <e2> el </e2> activa acolo."
+per:employee_of(e2,e1)
+
+
+20415	"Șase republicani și un democrat, <e1> Jeff Merkley </e1> din <e2> Oregon </e2>, s-au opus."
+per:employee_of(e1,e2)
+
+
+20416	"Ei sunt reprezentați în Camera Comunelor din Canada de membri ai Parlamentului din Partidul <e1> Conservator </e1>, Dick Harris și <e2> Jay Hill </e2>."
+per:employee_of(e2,e1)
+
+
+20417	"Înainte de a deveni oficialul numărul 2 al Departamentului de Stat al SUA, <e1> Negroponte </e1> a fost ambasador al SUA la <e2> Națiunile Unite </e2> și în Irak."
+per:employee_of(e1,e2)
+
+
+20422	"Agenția Yonhap și alte mass-media au raportat mai devreme că fiul mai tânăr al lui Lee, director la <e1> Samsung Electronics </e1> Co., nava-amiral a conglomeratului, urma să fie interogat despre presupuse tranzacții dubioase implicând structura corporativă a <e2> grupului </e2>."
+org:alternate_names(e2,e1)
+
+
+20439	"La 14 noiembrie 2007, <e1> Lothian and Borders Police </e1> a confirmat că rămășițele umane găsite în grădina din spatele casei de pe 50 Irvine Drive, o locuință din <e2> Margate </e2> ocupată de Tobin în 1991, erau ale lui Vicky Hamilton."
+org:city_of_headquarters(e1,e2)
+
+
+20444	"Suntem adunați la <e1> Bangkok </e1>, Thailanda, pentru conferința International Development Studies Conference on Mainstreaming Human Security : The Asian Contribution, desfășurată pe 4-5 octombrie 2007 la <e2> Chulalongkorn University </e2>."
+org:city_of_headquarters(e2,e1)
+
+
+20455	"Wonder face o scurtă referire la <e1> cântăreața </e1> <e2> Minnie Riperton </e2> în cântecul Positivity."
+per:title(e2,e1)
+
+
+20461	"Sudanul de Sud a cerut vineri fostului președinte al <e1> Kenyei </e1>, <e2> Daniel arap Moi </e2>, să intervină și să împiedice destrămarea acordului, acuzând Khartoum că nu-și pune în aplicare partea sa din înțelegerea de pace."
+no_relation
+
+
+20466	"John Wood este un inginer de sunet și producător englez, cunoscut mai ales pentru munca sa cu <e1> Fairport Convention </e1>, John Martyn, Cat Stevens, <e2> Sandy Denny </e2>, Nick Drake, The Incredible String Band, Pink Floyd, Nico și Squeeze."
+no_relation
+
+
+20468	"Soția sa, <e1> Muriel Humphrey </e1>, a fost numită de guvernatorul din <e2> Minnesota </e2>, Rudy Perpich, să servească în Senatul SUA până la organizarea unei alegeri speciale pentru ocuparea mandatului."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+20475	"Cea mai proeminentă dintre acestea este <e1> United Liberation Front of Asom </e1> ( <e2> ULFA </e2> )."
+org:alternate_names(e1,e2)
+
+
+20477	"<e1> Sun Caged </e1> este albumul de debut full-length al trupei olandeze de progressive metal Sun Caged, lansat la 22 octombrie 2003 de <e2> Lion Music </e2>."
+org:members(e2,e1)
+
+
+20482	"( Fără dată ) -- Peter S. Rummell, care a condus transformarea <e1> St. Joe Company </e1> din producător de hârtie în dezvoltator de locuri, se retrage din funcția de director executiv al companiei din <e2> Jacksonville </e2> la jumătatea lunii mai."
+org:city_of_headquarters(e1,e2)
+
+
+20504	"În 2000 lucra cu trupa franceză de băieți 2Be3 și, făcând promovare pentru albumul lor la Paris, unul dintre colegii de trupă i l-a prezentat pe muzicianul house și <e1> producătorul </e1> <e2> David Guetta </e2>."
+per:title(e2,e1)
+
+
+20509	"A fost redactor la Mountain <e1> Bike </e1> Action Magazine între 1986 și 1993, când s-a mutat la Mountain <e2> Bike magazine </e2> al Rodale, până când a fost concediat în 2004."
+no_relation
+
+
+20513	"După o ședere de trei ani, la întoarcerea în <e1> Antwerp </e1>, a devenit un colaborator frecvent al lui <e2> Peter Paul Rubens </e2> până în 1620."
+per:cities_of_residence(e2,e1)
+
+
+20514	"Inițial acordat sub numele New Chester în 1753, orașul a primit numele Hill în 1837 în onoarea lui <e1> Isaac Hill </e1>, guvernator al <e2> New Hampshire </e2> între 1836 și 1839."
+per:employee_of(e1,e2)
+
+
+20520	"<e1> Bernard Makuza </e1> ( născut la 30 septembrie 1961 ) este un politician rwandez care a fost <e2> prim-ministru </e2> al Rwandei între 8 martie 2000 și 6 octombrie 2011."
+per:title(e1,e2)
+
+
+20522	"Până când <e1> Kean College </e1> of New Jersey a devenit universitate în <e2> 1997 </e2>, sub președintele Ronald L. Applbaum, instituția atinsese un nivel mai înalt de recunoaștere academică și publică."
+org:founded(e1,e2)
+
+
+20526	"Sora ei, <e1> Susie </e1>, era proprietara și directoarea Netherwood School for Girls din Rothesay, <e2> New Brunswick </e2>."
+per:stateorprovinces_of_residence(e1,e2)
+
+
+20538	"<e1> McFadden </e1> s-a născut în Dublin, <e2> Irlanda </e2>, și a fost crescut catolic."
+per:country_of_birth(e1,e2)
+
+
+20542	"Programul de privatizare acoperă și intrarea capitalului privat în șantierele navale Viana do Castelo și vânzarea de acțiuni în companii din sectoarele industrial și de apărare, deschiderea capitalului companiei aeriene <e1> TAP Portugal </e1> și vânzarea Aeroports du <e2> Portugal </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+20550	"A doua zi au lansat un atac împotriva pozițiilor japoneze aflate pe <e1> două dealuri </e1> denumite Helen și <e2> Sadie </e2> de către australieni."
+no_relation
+
+
+20553	"Stațiile lui Asper ( inclusiv CKVU-TV din Vancouver, stațiile din Saskatchewan CFRE-TV/Regina și CFSK-TV/Saskatoon, CKND-TV din <e1> Winnipeg </e1> și CIHF-TV din Halifax ) au format timp de mai mulți ani o mini-rețea cunoscută sub numele de sistemul <e2> Canwest </e2> Global, care a evoluat ulterior în actualul Global, iar toate stațiile au început să folosească brandul Global ( pe lângă CIII ) în 1997."
+org:city_of_headquarters(e2,e1)
+
+
+20557	"A mai fost nevoie de încă 30 de ani înainte ca implementarea acestui plan inițial să înceapă, când <e1> Simon Fraser University </e1> a acceptat să transfere mai mult de 320 de hectare de teren deținut de universitate către orașul <e2> Burnaby </e2>, pentru a mai mult decât dubla dimensiunea Burnaby Mountain Conservation Area."
+no_relation
+
+
+20570	"Există 581 de magazine corporate în <e1> Quebec </e1> sub numele Couche-Tard, Provi-Soir și 7 jours ( achiziționate de la <e2> Metro Inc. </e2> ), precum și 298 de magazine afiliate, precum Tabatou."
+org:stateorprovince_of_headquarters(e2,e1)
+
+
+20571	"<e1> Colegiul </e1> are trei campusuri pentru studenți de șaisprezece până la nouăsprezece ani : <e2> Eastbourne </e2> Vocational Park și Lewes 6th Form College."
+org:subsidiaries(e1,e2)
+
+
+20580	"El este în concediu de la <e1> New Delhi </e1> 's <e2> Jawaharlal Nehru University </e2>, unde servește ca profesor de studii internaționale."
+org:city_of_headquarters(e2,e1)
+
+
+20587	"Ministerul transporturilor din <e1> Bagdad </e1> a confirmat joi că documentul de călătorie al șefului <e2> Iraqi Airways </e2>, Kifah Hassan, i-a fost confiscat după ce au fost depuse acte de către avocați care acționau pentru Kuwait Airways, companie care susține că i se datorează 1,2 miliarde de dolari."
+org:city_of_headquarters(e2,e1)
+
+
+20590	"<e1> Wynonna </e1> și Naomi s-au reunit pentru scurt timp într-o reclamă pentru lanțul de retail Kmart, cântând ca <e2> The Judds </e2> piesa Changing For the Better."
+per:employee_of(e1,e2)
+
+
+20591	"Aceasta este o listă de albume-tribut dedicate cântăreței-compozitoare, <e1> actriței </e1>, regizoarei, dansatoarei și antreprenoarei americane <e2> Madonna </e2>."
+per:title(e2,e1)
+
+
+20599	"<e1> El </e1> a început să depună mărturie miercurea trecută despre ascensiunea lui Taylor la putere în <e2> Liberia </e2> și legăturile dintre regimul său și guvernul Libiei."
+per:countries_of_residence(e1,e2)
+
+
+20604	"Enver Pașa, din <e1> Imperiul Otoman </e1>, a început să avanseze împreună cu nou-înființata Armată a <e2> Islamului </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+20622	"Era unchiul lui <e1> William Adams Richardson </e1>, care a fost Secretary of the <e2> Treasury </e2> al Statelor Unite între 1873 și 1874."
+per:title(e1,e2)
+
+
+20630	"Color of Soul, stilizat ca COLOR OF SOUL, este o melodie a cântăreței japoneze <e1> Kumi Koda </e1>, lansată ca al treilea ei single în <e2> Japonia </e2>."
+per:countries_of_residence(e1,e2)
+
+
+20633	"Steger a mai spus că nu va demisiona, iar la conferința de presă de marți, <e1> John Marshall </e1>, secretar pentru siguranță publică din <e2> Virginia </e2>, a venit de partea lui Steger."
+per:employee_of(e1,e2)
+
+
+20643	"Andrew <e1> John Lees </e1> ( născut în 1947 în Merseyside, <e2> Anglia </e2> ) este un neurolog englez."
+per:country_of_birth(e1,e2)
+
+
+20652	"A fost o sugestie uluitoare, aproximativ echivalentă cu situația în care Abraham Lincoln l-ar fi invitat pe <e1> Jefferson Davis </e1>, președinte al <e2> Confederate States </e2> of America, să fie președinte al Statelor Unite ale Americii -- pentru a evita carnagiul Războiului Civil."
+per:employee_of(e1,e2)
+
+
+20659	"Născut și provenind din East-Pakistan, Suhrawardy, la fel ca mulți dintre colegii săi din <e1> Muslim League </e1>, a studiat la Calcutta University și Oxford University, iar la întoarcerea <e2> sa </e2> în India, în 1921..."
+org:members(e1,e2)
+
+
+20674	"În 1974 a achiziționat <e1> Princess </e1> Cruises, o linie de croazieră nord-americană fondată în 1966 de <e2> Stanley McDonald </e2>."
+org:founded_by(e1,e2)
+
+
+20677	"Democrații au rămas la putere după 25 noiembrie 2002, în ciuda unei majorități republicane rezultate din victoria la alegerile speciale a lui <e1> Jim Talent </e1> din <e2> Missouri </e2>."
+per:employee_of(e1,e2)
+
+
+20683	"<e1> Burberry </e1> se pregătește pentru un show plin de vedete la <e2> Londra </e2>."
+per:cities_of_residence(e1,e2)
+
+
+20686	"Împiedicat să candideze pentru un al patrulea mandat conservator ca primar, partidul lui Atienza l-a nominalizat pe fiul său Ali Atienza pentru cursa pentru primărie, dar acesta a fost învins de senatorul de atunci Alfredo Lim, predecesorul lui Atienza ca primar ( Lim și-a dat demisia din Senat, iar <e1> Atienza </e1> a fost ulterior numit de președinta Gloria Macapagal-Arroyo secretar al <e2> Environment and Natural Resources </e2> )."
+per:employee_of(e1,e2)
+
+
+20694	"Rezultatele urmau să impresioneze întreaga lume : micul <e1> Mauritius </e1>, sub prim-ministrul Sir <e2> Anerood Jugnauth </e2>, a realizat un miracol economic."
+per:countries_of_residence(e2,e1)
+
+
+20721	"După două înfrângeri usturătoare ale Springboks în fața All Blacks în Noua Zeelandă, ambele arbitrate de irlandezii Alan Lewis și Alain Rolland, de Villiers a pus sub semnul întrebării deciziile lor în emisiunea „ Rugby Club ” de la <e1> Fox Sports </e1> din <e2> Australia </e2>, pe 21 iulie."
+org:country_of_headquarters(e1,e2)
+
+
+20727	"Comentarii ca acelea și complotul descoperit sunt inevitabile, deoarece regiunea încă se confruntă cu trecutul său, a spus Dan Fountain, profesor asistent de istorie la <e1> Meredith College </e1> din <e2> Raleigh </e2>, North Carolina."
+org:city_of_headquarters(e1,e2)
+
+
+20734	"Sir Peter Hugh Morrison PC ( 2 iunie 1944 - 13 iulie 1995 ) a fost un politician conservator <e1> britanic </e1>, deputat pentru Chester între 1974 și 1992 și Parliamentary Private Secretary ( PPS ) al prim-ministrului <e2> Margaret Thatcher </e2>."
+per:origin(e2,e1)
+
+
+20747	"A urmat Instituto Superior de..., Instituto Nacional Superior, Saint Joseph's University din Philadelphia și <e1> Chapman University </e1> din <e2> Orange </e2> County, California."
+org:city_of_headquarters(e1,e2)
+
+
+20749	"Mai devreme, se întâlnise deja cu noul prim-ministru polonez Kazimierz Marcinkiewicz și cu președintele <e1> Lituaniei </e1>, <e2> Valdas Adamkus </e2>."
+per:origin(e2,e1)
+
+
+20755	"Președinții SUA Franklin D. Roosevelt, Dwight D. Eisenhower și John F. Kennedy au stat cu toții la The Kimball - unii înainte și unii după tranziția din anii 1940 la Sheraton-Kimball <e1> Hotel </e1>, operat de <e2> Sheraton Hotels and Resorts </e2>."
+org:alternate_names(e2,e1)
+
+
+20766	"Toronto FC este operată de <e1> Maple Leaf Sports Entertainment </e1> Ltd., care deține și operează Toronto Maple Leafs, Toronto Raptors și <e2> Toronto Marlies </e2>, alături de proiecte sportive precum Leafs TV, NBA TV Canada și GolTV Canada."
+org:subsidiaries(e1,e2)
+
+
+20775	"S-a mutat în <e1> Anglia </e1> la începutul anilor 1990, unde a lucrat ca profesor și a antrenat canotaj la <e2> Latymer Upper School </e2>, Hammersmith."
+org:country_of_headquarters(e2,e1)
+
+
+20780	"U.S. Department of Energy a sprijinit eforturile companiei <e2> DuPont </e2>, cu sediul în Wilmington, <e1> Delaware </e1>, și ale Genencor, o importantă companie de biotehnologie industrială, prin multiple granturi însumând mai mult de 60 de milioane de dolari din 2002, au notat aceștia."
+org:stateorprovince_of_headquarters(e2,e1)
+
+
+20789	"Este un ordin străvechi care îl urmează pe liderul spiritual, Sanctitatea Sa <e1> Sakya Trizin </e1>, un rege din vechiul <e2> Tibet </e2>."
+no_relation
+
+
+20795	"Segregarea era în vigoare în acea regiune, iar el a mers la o școală exclusiv pentru elevi de culoare până când a urmat colegiul la <e1> Wiley College </e1> din <e2> Marshall </e2>, Texas."
+org:city_of_headquarters(e1,e2)
+
+
+20807	"Potrivit Who's Who In Australia, Power a fost educat la <e1> Barker College </e1> din <e2> Hornsby </e2>, o școală a Bisericii Anglicane."
+org:city_of_headquarters(e1,e2)
+
+
+20832	"Looking for Love este o piesă lansată sub numele <e1> Karen Carpenter </e1>, considerată prima lansare a ceea ce avea să devină <e2> The Carpenters </e2>."
+per:employee_of(e1,e2)
+
+
+20843	"A părăsit Academie Ny Antsika în ianuarie 2008 și s-a mutat la Mueang Thong NongJork United în Thailand Division 1 League, iar după 6 luni a plecat în iulie din Thailanda și s-a mutat la SO Romorantin în <e1> Franța </e1> <e2> Championnat National </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+20849	"<e1> National Film and Television School </e1> ( NFTS ) a fost înființată în 1971 și are sediul la Beaconsfield Studios din Beaconsfield, <e2> Buckinghamshire </e2>, fiind situată aproape de Pinewood Studios."
+org:city_of_headquarters(e1,e2)
+
+
+20851	"Cea mai mare dintre casele de schimb valutar de la acea vreme ( regretatul Sheikh Salem Bin Mahfouz ) a fondat în cele din urmă prima bancă a <e1> Arabiei Saudite </e1>, <e2> National Commercial Bank </e2> ( NCB )."
+org:country_of_headquarters(e2,e1)
+
+
+20876	"Eugene Joseph Wright ( născut la 29 mai 1923 ), poreclit The Senator, este un contrabasist american de jazz, cunoscut mai ales pentru activitatea sa ca membru al <e1> Dave Brubeck </e1> Quartet, în special pe cel mai faimos album al grupului, Time Out ( 1959 ), alături de <e2> pianistul </e2> Brubeck, bateristul Joe Morello și saxofonistul Paul Desmond."
+per:title(e1,e2)
+
+
+20882	"SingTel să preia o participație de 30 la sută în <e1> Pakistan </e1> 's <e2> Warid Telecom </e2>."
+org:country_of_headquarters(e2,e1)
+
+
+20892	"Pe 4 septembrie 2009, Ashton și-a anunțat candidatura pentru a-i succeda lui <e1> Gary Doer </e1> ca lider al NDP din <e2> Manitoba </e2>."
+per:employee_of(e1,e2)
+
+
+20901	"Două dintre cărțile ei, The Wind Has <e1> Wings </e1> : Poems from <e2> Canada </e2> și The Loon's Necklace, au fost recunoscute cu Amelia Frances Howard-Gibbon Illustrator's Award pentru ilustrațiile remarcabile din literatura canadiană pentru copii."
+no_relation
+
+
+20910	"Include cântece precum It's Going to Take Some Time ( locul 12 în <e1> SUA </e1> pentru The Carpenters ), Sweet Seasons, un hit de locul 9 pentru Carole <e2> King </e2>, și Brother Brother."
+per:stateorprovinces_of_residence(e2,e1)
+
+
+20916	"<e1> Serneholt </e1> a fost jurat la X factor în <e2> Suedia </e2>, unde a fost mentorul grupurilor."
+per:countries_of_residence(e1,e2)
+
+
+20927	"<e1> Academy </e1> a fost fondată în <e2> 1907 </e2> ; misiunea sa este să educe tineri și tinere într-o comunitate grijulie bazată pe valori creștine."
+org:founded(e1,e2)
+
+
+20934	"În cei zece ani ai lui <e1> Hosley </e1> la <e2> BMC </e2>, vânzările au crescut de la sub un milion la peste 100 de milioane de dolari, iar numărul angajaților de la doi ( Hosley și Moores ) la peste 500 de persoane."
+org:founded_by(e2,e1)
+
+
+20966	"<e1> Hoyte </e1> s-a născut în capitala <e2> Guyanei </e2>, Georgetown."
+per:country_of_birth(e1,e2)
+
+
+20968	"Rutelli a condus partidul până când acesta a fuzionat în <e1> Democratic Party </e1> la <e2> 14 octombrie 2007 </e2>."
+org:founded(e1,e2)
+
+
+20975	"Spitalul este situat în cadrul <e1> Macquarie University </e1> și este primul spital privat amplasat într-un campus universitar din <e2> Australia </e2>."
+org:country_of_headquarters(e1,e2)
+
+
+20978	"Membru al <e1> Pakistan </e1> Peoples Party ( PPP ), el a servit și ca ministru în cabinetul interimar al prim-ministrului <e2> Muhammad Mian Soomro </e2> sub Pervez Musharraf."
+no_relation
+
+
+20994	"Un judecător chilian a respins miercuri cererea Limei de extrădare a fostului președinte peruan <e1> Alberto Fujimori </e1> în <e2> Peru </e2>, unde se confruntă cu acuzații de corupție și încălcări ale drepturilor omului."
+no_relation
+
+
+21000	"Square <e1> Enix </e1> este o companie japoneză de dezvoltare și publicare de jocuri video, formată prin fuziunea din <e2> 1 aprilie 2003 </e2> dintre dezvoltatorul de jocuri video Square și editorul Enix."
+org:founded(e1,e2)
+
+
+21006	"Un alt contributor notabil la Douglass Park and Community Center este angajatul Memphis Park Commission, Maurice Goode Sr., fost rezident din Douglass, alături de mama sa, numeroșii frați și surori și absolvent al <e2> Douglass High </e2> din <e1> Memphis </e1>."
+org:city_of_headquarters(e2,e1)
+
+
+21008	"Deoarece funcția de președinte pro tempore era ocupată de senatorul republican <e1> Thomas W. Ferry </e1> din <e2> Michigan </e2>, această metodă l-ar fi favorizat pe Hayes."
+per:employee_of(e1,e2)
+
+
+21009	"<e1> Manmohan Singh </e1> a putut deveni membru al Rajya Sabha și astfel prim-ministru, în principal pretinzând în mod fals că era rezident al casei lui Hiteswar Saikia din <e2> Guwahati </e2>."
+per:cities_of_residence(e1,e2)
+
+
+21024	"<e1> Interesul său </e1> pentru paleontologie și geologie l-a determinat să se mute la <e2> Vernal </e2>, Utah."
+per:cities_of_residence(e1,e2)
+
+
+21032	"Regret mult plecarea lui <e1> Blair </e1>, care a fost întotdeauna un om care a căutat compromisuri în Europa și care a adus <e2> Regatul Unit </e2> în Europa, a adăugat liderul francez."
+per:employee_of(e1,e2)
+
+
+21033	"A devenit partener codeshare cu <e1> Continental Micronesia </e1> în decembrie 1992 și a preluat zborurile către <e2> Guam </e2>, Rota și Saipan."
+org:subsidiaries(e2,e1)
+
+
+21040	"În 2005, <e1> Matt Ellis </e1> a părăsit Australia cu cel mai recent album al său și a pornit într-un turneu prin Canada și <e2> SUA </e2>, care a inclus concerte în și în jurul Vancouver, insulele Hornby și Denman și la festivalul North by Northeast ( NxNE ) din Toronto."
+per:countries_of_residence(e1,e2)
+
+
+21041	"Dar marți, Bill Strickland, director sportiv adjunct la <e1> UMass </e1>, a spus că dr. Joel Gore, directorul medicinei cardiovasculare de la <e2> centru </e2>, i-a spus lui John Calipari, antrenorul Minutemen, că Camby poate juca."
+no_relation
+
+
+21043	"Cu <e1> NAZA </e1> FC a câștigat campionatul <e2> Malaysia </e2> Premier League 2007-08."
+org:members(e2,e1)
+
